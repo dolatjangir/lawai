@@ -80,7 +80,7 @@ const navItems: NavItem[] = [
           title: "Core Legal",
           items: [
             {
-              icon: <img src="https://res.cloudinary.com/djipgt6vc/image/upload/v1774335520/img-1_nz99v7.png" className="max-w-16 max-h-16" />,
+              icon: <img src="/indian-legal-research-agent.png" className="max-w-16 max-h-16" />,
               title: "Indian Legal Research Agent",
               description: "The brain of your LawAI — researches statutes, precedents, and legal opinions instantly.",
               href: "/ai-agents/Indian-Legal-Research-Agent"

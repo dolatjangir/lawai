@@ -27,7 +27,7 @@ function Hero() {
     <div>
          {/* Hero Section */}
             <section className="relative mt-12 pt-28 pb-8 lg:pt-24  overflow-hidden">
-              <div className="absolute inset-0 bg-[url('/assets/mobile-screen-hero-image.png')] sm:bg-[url('https://res.cloudinary.com/djipgt6vc/image/upload/v1774335521/hero-2_daxnm1.png')] bg-center bg-cover lg:h-screen after:bg-slate-900/10 after:absolute after:top-0 after:left-0 after:w-full after:h-full bg-no-repeat " />
+              <div className="absolute inset-0 bg-[url('/hero-bg2.png')] bg-center bg-cover lg:h-screen after:bg-slate-900/10 after:absolute after:top-0 after:left-0 after:w-full after:h-full bg-no-repeat " />
               <div className="absolute top-0 right-0 w-1/2 h-full  to-transparent " />
               
               <div className="relative w-full h-full  px-[var(--space-4)] sm:px-[var(--space-6)] lg:px-[var(--space-8)]">
@@ -61,17 +61,17 @@ function Hero() {
                    
                   </div>
       
-                 <div className="hero-visual relative">
+                 {/* <div className="hero-visual relative">
                        <div className="bg-transparent   rounded-3xl   relative z-10 ">
                         <img
-                          src="https://res.cloudinary.com/djipgt6vc/image/upload/v1774335519/hero-right-img-estateai_qvw9of.png" 
+                          src="/hero-robot-img2.png" 
                            alt="LawAI Dashboard" 
                            
-                           className="rounded-2xl w-full h-full object-cover"
+                           className="rounded-2xl w-full h-full object-cover "
                          />
                       
                        </div>
-                     </div>
+                     </div> */}
                 </div>
               </div>
             </section>
