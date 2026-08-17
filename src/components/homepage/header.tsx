@@ -413,7 +413,7 @@ const toggleMobileItem = (label: string) => {
               boxShadow: "0 10px 15px -3px var(--color-primary-600)/25",
             }}
           >
-           <Link href="/">  <img width={250} height={200} src="/assets/lawai-logo.png" alt="LawAI" /></Link>
+           <Link href="/">  <img width={210} height={160} src="/lawsetu-logo.png" alt="LawAI" /></Link>
           </div>
         </div>
 
