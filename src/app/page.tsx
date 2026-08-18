@@ -412,7 +412,7 @@ const Home = () => {
    
 
       {/* Navigation */}
-    <Header/>
+   
 
       {/* Hero Section */}
      <Hero/>
@@ -430,7 +430,7 @@ const Home = () => {
       {/* Features Section */}
       {/* <Features/> */}
       {/* hand image section */}
-<section className="py-20 bg-white">
+<section className="py-4 bg-white">
   <div className="max-w-6xl mx-auto px-6">
     <div className="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
       
@@ -438,7 +438,7 @@ const Home = () => {
       <div className="flex justify-center relative after:absolute after:-bottom-10 sm:after:-bottom-14 after:left-0 after:w-1/2 after:h-1/2 after:bg-linear-to-t  after:from-white after:via-white/100 after:to-transparent after:rotate-35 sm:after:rotate-35">
         <img 
           src="/assets/hand-phone-img.png" 
-          alt="LeadBot AI Mobile" 
+          alt="LawAI Mobile Assistant" 
           width={400} 
           height={500}
           className="drop-shadow-xl "
@@ -451,13 +451,13 @@ const Home = () => {
     className="text-3xl md:text-5xl font-bold mb-6 leading-tight"
     style={{ color: 'var(--color-primary-900)' }}
   >
-    Your AI Sales Assistant, Always With You
+    Your AI Legal Assistant, Always With You
   </h2>
         <p 
     className="text-lg leading-relaxed mb-6"
     style={{ color: 'var(--color-primary-800)' }}
   >
-   Never miss a potential buyer again. Whether you're traveling, meeting clients, or away from your desk, your AI keeps working for you — capturing leads, responding instantly, and helping you close more deals right from your phone.
+   Never miss a potential client again. Whether you're in court, traveling for a deposition, or away from your desk, your AI keeps working for you — capturing inquiries, responding instantly to client questions, and helping you manage intakes right from your phone.
   </p>
       </div>
 
@@ -465,7 +465,7 @@ const Home = () => {
   </div>
 </section>
  {/* this is chart section */}
- <section className="py-20 bg-white">
+ <section className="py-4 bg-white">
   <div className="max-w-6xl mx-auto px-6">
     <div className="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
       
@@ -485,13 +485,13 @@ const Home = () => {
     className="text-3xl md:text-5xl font-bold mb-6 leading-tight"
     style={{ color: 'var(--color-primary-900)' }}
   >
-    Don’t Lose Leads Just Because You Respond Late
+    Don't Lose Clients Just Because You Respond Late
   </h2>
         <p 
     className="text-lg leading-relaxed mb-6"
     style={{ color: 'var(--color-primary-800)' }}
   >
-Most buyers go with the agent who replies first. Our AI responds instantly to every inquiry — anytime, day or night — answering questions, understanding needs, and even booking meetings for you before someone else does.
+Most potential clients hire the firm that replies first. Our AI responds instantly to every inquiry — anytime, day or night — answering initial questions, understanding case needs, and even scheduling consultations for you before they move on to another firm.
    </p>
    <Link href="/resources/howitworks"><button className="group relative inline-flex items-center gap-3 px-8 py-4 bg-gradient-to-r from-[#0066cc] to-[#3399ff] text-white font-semibold rounded-xl overflow-hidden transition-all duration-300 hover:shadow-lg hover:shadow-blue-500/30 hover:-translate-y-0.5">
   <span className="relative z-10">Learn More</span>
@@ -503,7 +503,7 @@ Most buyers go with the agent who replies first. Our AI responds instantly to ev
       <div className="flex justify-center ">
         <img 
           src="/assets/chart.png" 
-          alt="LeadBot AI Mobile" 
+          alt="LawAI Client Response Analytics" 
           width={400} 
           height={500}
           className="drop-shadow-xl "

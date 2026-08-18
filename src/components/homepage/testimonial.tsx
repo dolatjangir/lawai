@@ -29,27 +29,27 @@ interface StatItemProps {
   label: string;
 }
 
-/* ─── Design tokens – light theme ────────────────────────────────────────── */
+/* ─── Design tokens – mapped to global.css primary / secondary scale ───────── */
 const C = {
-  pageBg:          "#f0f6ff",
+  pageBg:          "var(--color-secondary-50)",
   surface:         "#ffffff",
-  surfaceActive:   "#eaf2ff",
-  border:          "rgba(0,102,204,.13)",
-  borderHover:     "rgba(0,102,204,.32)",
-  borderActive:    "rgba(0,102,204,.55)",
-  borderTopRule:   "rgba(0,102,204,.1)",
-  primary:         "#0066cc",
-  primary500:      "#1a7ae6",
-  primary400:      "#3399ff",
-  primary200:      "#99ccff",
-  primary100:      "#cce5ff",
-  primary50:       "#e6f2ff",
-  textHeading:     "#001e42",
-  textBody:        "#1a4978",
-  textMuted:       "#5580a8",
-  textFaint:       "#92b3d0",
-  success:         "#0a9e72",
-  warnStar:        "#f59e0b",
+  surfaceActive:   "var(--color-secondary-100)",
+  border:          "color-mix(in srgb, var(--color-secondary-600) 13%, transparent)",
+  borderHover:     "color-mix(in srgb, var(--color-secondary-600) 32%, transparent)",
+  borderActive:    "color-mix(in srgb, var(--color-secondary-600) 55%, transparent)",
+  borderTopRule:   "color-mix(in srgb, var(--color-secondary-600) 10%, transparent)",
+  primary:         "var(--color-primary-600)",
+  primary500:      "var(--color-primary-500)",
+  primary400:      "var(--color-secondary-400)",
+  primary200:      "var(--color-secondary-200)",
+  primary100:      "var(--color-secondary-100)",
+  primary50:       "var(--color-secondary-50)",
+  textHeading:     "var(--text-primary)",
+  textBody:        "var(--text-secondary)",
+  textMuted:       "var(--color-neutral-500)",
+  textFaint:       "var(--color-neutral-400)",
+  success:         "var(--color-success-600)",
+  warnStar:        "var(--color-warning-500)",
   white:           "#ffffff",
 };
 
@@ -159,7 +159,7 @@ const StarRating: FC<{ rating: number }> = ({ rating }) => (
   <div style={{ display: "flex", gap: 3, marginBottom: 12 }}>
     {Array.from({ length: 5 }).map((_, i) => (
       <svg key={i} width="14" height="14" viewBox="0 0 16 16"
-        fill={i < rating ? C.warnStar : "rgba(245,158,11,.2)"} aria-hidden="true">
+        fill={i < rating ? C.warnStar : "color-mix(in srgb, var(--color-warning-500) 20%, transparent)"} aria-hidden="true">
         <path d="M8 1l1.8 3.6 4 .6-2.9 2.8.7 4L8 10l-3.6 2 .7-4L2.2 5.2l4-.6z" />
       </svg>
     ))}
@@ -211,8 +211,8 @@ const TestimonialCard: FC<TestimonialCardProps> = ({ testimonial, index, isActiv
     transition: "border-color .25s, transform .2s, box-shadow .25s",
     transform: isActive ? "translateY(-3px)" : "translateY(0)",
     boxShadow: isActive
-      ? `0 0 0 3px ${C.primary100}, 0 8px 28px rgba(0,102,204,.1)`
-      : "0 1px 6px rgba(0,60,120,.06), 0 4px 16px rgba(0,60,120,.04)",
+      ? `0 0 0 3px ${C.primary100}, 0 8px 28px color-mix(in srgb, var(--color-secondary-600) 10%, transparent)`
+      : "0 1px 6px color-mix(in srgb, var(--color-secondary-900) 6%, transparent), 0 4px 16px color-mix(in srgb, var(--color-secondary-900) 4%, transparent)",
     animationDelay: `${index * 75}ms`,
     animation: "tl-fadeIn .45s ease both",
   };
@@ -318,7 +318,7 @@ const StatItem: FC<StatItemProps> = ({ value, label }) => (
     background: C.surface,
     border: `1px solid ${C.border}`,
     borderRadius: 12, flex: 1, minWidth: 96,
-    boxShadow: "0 2px 8px rgba(0,60,120,.05)",
+    boxShadow: "0 2px 8px color-mix(in srgb, var(--color-secondary-900) 5%, transparent)",
   }}>
     <span style={{
       fontSize: 22, fontWeight: 800, color: C.primary,
@@ -368,14 +368,14 @@ const TestimonialsSection: FC = () => {
         <div style={{
           position: "absolute", top: -160, right: -160,
           width: 640, height: 640, borderRadius: "50%", pointerEvents: "none",
-          background: "radial-gradient(circle,rgba(0,102,204,.08) 0%,transparent 70%)",
+          background: "radial-gradient(circle,color-mix(in srgb, var(--color-secondary-600) 8%, transparent) 0%,transparent 70%)",
         }} />
 
         {/* Glow – bottom left */}
         <div style={{
           position: "absolute", bottom: -140, left: -120,
           width: 600, height: 600, borderRadius: "50%", pointerEvents: "none",
-          background: "radial-gradient(circle,rgba(51,153,255,.06) 0%,transparent 70%)",
+          background: "radial-gradient(circle,color-mix(in srgb, var(--color-secondary-400) 6%, transparent) 0%,transparent 70%)",
         }} />
 
         <div style={{ maxWidth: 1280, margin: "0 auto", padding: "0 24px", position: "relative", zIndex: 2 }}>
@@ -387,7 +387,7 @@ const TestimonialsSection: FC = () => {
             <div style={{
               display: "inline-flex", alignItems: "center", gap: 8,
               background: C.primary50,
-              border: `1px solid rgba(0,102,204,.22)`,
+              border: `1px solid color-mix(in srgb, var(--color-secondary-600) 22%, transparent)`,
               color: C.primary, fontSize: 11, letterSpacing: ".12em",
               textTransform: "uppercase", padding: "5px 14px", borderRadius: 20,
               marginBottom: 20, fontFamily: "monospace", fontWeight: 700,
@@ -401,21 +401,28 @@ const TestimonialsSection: FC = () => {
               </span>
               Verified Lawyer Results
             </div>
-
-            <h2 style={{
-              fontSize: "clamp(26px,4vw,40px)", fontWeight: 800, color: C.textHeading,
-              letterSpacing: "-.5px", lineHeight: 1.15, marginBottom: 12,
-              fontFamily: "system-ui, sans-serif",
-            }}>
-              Trusted by{" "}
-              <span style={{
-                background: `linear-gradient(90deg,${C.primary},${C.primary400})`,
-                WebkitBackgroundClip: "text", WebkitTextFillColor: "transparent",
-              }}>
-                Legal Professionals
-              </span>{" "}
-              Across India
-            </h2>
+<h2
+  style={{
+    fontSize: "clamp(26px,4vw,40px)",
+    fontWeight: 800,
+    color: C.textHeading,
+    letterSpacing: "-.5px",
+    lineHeight: 1.15,
+    marginBottom: 12,
+    fontFamily: "system-ui, sans-serif",
+  }}
+>
+  Trusted by{" "}
+  <span
+    style={{
+      color: C.primary,
+      WebkitTextFillColor: C.primary,
+    }}
+  >
+    Legal Professionals
+  </span>{" "}
+  Across India
+</h2>
 
             <p style={{ fontSize: 15, color: C.textBody, lineHeight: 1.65, fontFamily: "system-ui, sans-serif" }}>
               Real results from real law practices. Every metric below was reported
@@ -488,17 +495,17 @@ const TestimonialsSection: FC = () => {
                 background: `linear-gradient(135deg,${C.primary},${C.primary500})`,
                 color: C.white, fontWeight: 700, fontSize: 13,
                 border: "none", cursor: "pointer",
-                boxShadow: "0 4px 20px rgba(0,102,204,.28)",
+                boxShadow: "0 4px 20px color-mix(in srgb, var(--color-primary-600) 28%, transparent)",
                 fontFamily: "system-ui, sans-serif",
                 transition: "transform .2s, box-shadow .2s",
               }}
               onMouseEnter={(e) => {
                 e.currentTarget.style.transform = "translateY(-1px)";
-                e.currentTarget.style.boxShadow = "0 6px 28px rgba(0,102,204,.4)";
+                e.currentTarget.style.boxShadow = "0 6px 28px color-mix(in srgb, var(--color-primary-600) 40%, transparent)";
               }}
               onMouseLeave={(e) => {
                 e.currentTarget.style.transform = "translateY(0)";
-                e.currentTarget.style.boxShadow = "0 4px 20px rgba(0,102,204,.28)";
+                e.currentTarget.style.boxShadow = "0 4px 20px color-mix(in srgb, var(--color-primary-600) 28%, transparent)";
               }}
             >
               Read All Success Stories

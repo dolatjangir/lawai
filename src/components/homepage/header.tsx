@@ -83,7 +83,7 @@ const navItems: NavItem[] = [
               icon: <img src="/indian-legal-research-agent.png" className="max-w-16 max-h-16" />,
               title: "Indian Legal Research Agent",
               description: "The brain of your LawAI — researches statutes, precedents, and legal opinions instantly.",
-              href: "/ai-agents/Indian-Legal-Research-Agent"
+              href: "/ai-agents/indian-legal-research-agent"
             },
             {
               icon: <img src="https://res.cloudinary.com/djipgt6vc/image/upload/v1774335520/img-2_l1xdll.png" className="max-w-16 max-h-16" />,

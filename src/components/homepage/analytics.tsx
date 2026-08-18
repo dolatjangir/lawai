@@ -76,9 +76,12 @@ const automations: AutomationItem[] = [
 
 const getVariantStyles = (variant: string): string => {
   const styles: Record<string, string> = {
-    assistant: 'bg-gradient-to-br from-blue-200 to-blue-100 border-blue-200 shadow-xl',
-    support: 'bg-gradient-to-br from-blue-300 to-cyan-100 border-blue-300 shadow-xl',
-    meeting: 'bg-gradient-to-br from-blue-300 to-cyan-100 border-blue-300 shadow-xl',
+    assistant:
+      'bg-gradient-to-br from-[var(--color-secondary-200)] to-[var(--color-secondary-100)] border-[var(--color-secondary-200)] shadow-xl',
+    support:
+      'bg-gradient-to-br from-[var(--color-primary-300)] to-[var(--color-secondary-100)] border-[var(--color-primary-300)] shadow-xl',
+    meeting:
+      'bg-gradient-to-br from-[var(--color-secondary-300)] to-[var(--color-primary-100)] border-[var(--color-secondary-300)] shadow-xl',
   };
   return styles[variant] || styles.assistant;
 };
@@ -98,11 +101,11 @@ function HomeAutomationsPage(): React.JSX.Element {
             {/* Content - Left Side - Centered */}
             <div className="py-8 px-6 lg:px-8 flex-1 flex flex-col justify-center items-center text-center lg:w-1/2">
               <div className="mb-4">
-                <h3 className="text-2xl lg:text-3xl font-bold text-gray-900 leading-tight">
+                <h3 className="text-2xl lg:text-3xl font-bold text-[var(--text-primary)] leading-tight">
                   {firstAutomation.title}
                 </h3>
               </div>
-              <p className="text-lg text-gray-500 leading-relaxed max-w-md">
+              <p className="text-lg text-[var(--text-secondary)] leading-relaxed max-w-md">
                 {firstAutomation.description}
               </p>
             </div>
@@ -126,11 +129,11 @@ function HomeAutomationsPage(): React.JSX.Element {
               >
                 <div className="p-6 lg:p-8 flex-1">
                   <div className="mb-4">
-                    <h3 className="text-2xl lg:text-3xl font-bold text-gray-900 leading-tight">
+                    <h3 className="text-2xl lg:text-3xl font-bold text-[var(--text-primary)] leading-tight">
                       {automation.title}
                     </h3>
                   </div>
-                  <p className="text-lg text-gray-500 leading-relaxed">
+                  <p className="text-lg text-[var(--text-secondary)] leading-relaxed">
                     {automation.description}
                   </p>
                 </div>
@@ -246,18 +249,18 @@ const Analytics = () => {
       </section>
 
       {/* How It Works */}
-      <section id="how-it-works" className="py-24 relative overflow-hidden bg-gradient-to-b from-slate-50 via-white to-slate-50">
+      <section id="how-it-works" className="py-24 relative overflow-hidden bg-gradient-to-b from-[var(--color-neutral-50)] via-white to-[var(--color-neutral-50)]">
         {/* Background AI Grid Pattern */}
         <div className="absolute inset-0 opacity-[0.03]">
           <div className="absolute inset-0" style={{
-            backgroundImage: `radial-gradient(circle at 1px 1px, rgb(59 130 246) 1px, transparent 0)`,
+            backgroundImage: `radial-gradient(circle at 1px 1px, var(--color-secondary-500) 1px, transparent 0)`,
             backgroundSize: '40px 40px'
           }} />
         </div>
 
         {/* Floating Robot Elements */}
         <div className="absolute top-20 left-10 opacity-20 animate-pulse">
-          <svg width="120" height="120" viewBox="0 0 120 120" fill="none" className="text-blue-500">
+          <svg width="120" height="120" viewBox="0 0 120 120" fill="none" className="text-[var(--color-secondary-500)]">
             <rect x="35" y="30" width="50" height="40" rx="8" fill="currentColor" fillOpacity="0.2" />
             <circle cx="45" cy="50" r="6" fill="currentColor" />
             <circle cx="75" cy="50" r="6" fill="currentColor" />
@@ -270,7 +273,7 @@ const Analytics = () => {
         </div>
 
         <div className="absolute bottom-20 right-10 opacity-20 animate-bounce" style={{ animationDuration: '3s' }}>
-          <svg width="100" height="100" viewBox="0 0 100 100" fill="none" className="text-indigo-500">
+          <svg width="100" height="100" viewBox="0 0 100 100" fill="none" className="text-[var(--color-primary-500)]">
             <rect x="25" y="25" width="50" height="35" rx="6" fill="currentColor" fillOpacity="0.2" />
             <circle cx="40" cy="42" r="5" fill="currentColor" />
             <circle cx="60" cy="42" r="5" fill="currentColor" />
@@ -295,18 +298,18 @@ const Analytics = () => {
             </div>
 
             {/* Badge in front of robot */}
-            <div className="relative z-10 inline-flex items-center gap-2 px-4 py-2 rounded-full bg-gradient-to-r from-blue-50 to-indigo-50 border border-blue-100 mb-6 shadow-lg">
+            <div className="relative z-10 inline-flex items-center gap-2 px-4 py-2 rounded-full bg-gradient-to-r from-[var(--color-secondary-50)] to-[var(--color-primary-50)] border border-[var(--color-primary-100)] mb-6 shadow-lg">
               <span className="relative flex h-2 w-2">
-                <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-blue-400 opacity-75"></span>
-                <span className="relative inline-flex rounded-full h-2 w-2 bg-blue-500"></span>
+                <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-[var(--color-secondary-400)] opacity-75"></span>
+                <span className="relative inline-flex rounded-full h-2 w-2 bg-[var(--color-secondary-500)]"></span>
               </span>
-              <span className="text-sm font-medium text-blue-700">AI-Powered Legal Practice</span>
+              <span className="text-sm font-medium text-[var(--color-secondary-700)]">AI-Powered Legal Practice</span>
             </div>
 
-            <h2 className="text-4xl md:text-5xl font-bold mb-6 bg-gradient-to-r from-slate-900 via-blue-900 to-slate-900 bg-clip-text text-transparent">
+            <h2 className="text-4xl md:text-5xl font-bold mb-6 bg-gradient-to-r from-[var(--color-neutral-900)] via-[var(--color-primary-900)] to-[var(--color-neutral-900)] bg-clip-text text-transparent">
               Your AI Handles the Legal Heavy Lifting
             </h2>
-            <p className="text-xl text-slate-600 leading-relaxed">
+            <p className="text-xl text-[var(--text-secondary)] leading-relaxed">
               No more all-nighters reading case law. Our AI understands Indian legal context and gets your research, drafting, and strategy ready within minutes.
             </p>
           </div>
@@ -314,19 +317,19 @@ const Analytics = () => {
           {/* AI Steps Grid */}
           <div className="grid lg:grid-cols-3 gap-8 relative">
             {/* Connection Lines - Desktop */}
-            <div className="hidden lg:block absolute top-1/2 left-1/3 right-1/3 h-0.5 bg-gradient-to-r from-blue-200 via-indigo-200 to-blue-200 -translate-y-1/2 z-0" />
+            <div className="hidden lg:block absolute top-1/2 left-1/3 right-1/3 h-0.5 bg-gradient-to-r from-[var(--color-secondary-200)] via-[var(--color-primary-200)] to-[var(--color-secondary-200)] -translate-y-1/2 z-0" />
 
             {steps.map((step, idx) => (
               <div key={idx} className="relative group z-10">
                 {/* Card Container */}
-                <div className="relative bg-white rounded-3xl p-8 shadow-lg shadow-slate-200/50 border border-slate-100 
-                                hover:shadow-2xl hover:shadow-blue-500/10 hover:border-blue-200 
+                <div className="relative bg-white rounded-3xl p-8 shadow-lg shadow-[var(--color-neutral-200)]/50 border border-[var(--border-light)] 
+                                hover:shadow-2xl hover:shadow-[var(--color-secondary-500)]/10 hover:border-[var(--color-secondary-200)] 
                                 transition-all duration-500 ease-out hover:-translate-y-2">
 
                   {/* AI Robot Icon - Top */}
                   <div className="absolute -top-6 left-1/2 -translate-x-1/2">
-                    <div className="w-12 h-12 rounded-2xl bg-gradient-to-br from-blue-500 to-indigo-600 
-                                    flex items-center justify-center shadow-lg shadow-blue-500/30
+                    <div className="w-12 h-12 rounded-2xl bg-gradient-to-br from-[var(--color-secondary-500)] to-[var(--color-primary-600)] 
+                                    flex items-center justify-center shadow-lg shadow-[var(--color-secondary-500)]/30
                                     group-hover:scale-110 group-hover:rotate-3 transition-all duration-500">
                       {idx === 0 && (
                         <svg className="w-6 h-6 text-white" fill="none" viewBox="0 0 24 24" stroke="currentColor">
@@ -352,9 +355,9 @@ const Analytics = () => {
 
                   {/* Step Number Badge */}
                   <div className="flex justify-center mb-6 mt-4">
-                    <div className="w-10 h-10 rounded-full bg-slate-100 flex items-center justify-center
-                                    group-hover:bg-blue-50 transition-colors duration-300">
-                      <span className="text-lg font-bold text-slate-400 group-hover:text-blue-600 transition-colors">
+                    <div className="w-10 h-10 rounded-full bg-[var(--color-neutral-100)] flex items-center justify-center
+                                    group-hover:bg-[var(--color-secondary-50)] transition-colors duration-300">
+                      <span className="text-lg font-bold text-[var(--color-neutral-400)] group-hover:text-[var(--color-secondary-600)] transition-colors">
                         0{idx + 1}
                       </span>
                     </div>
@@ -362,10 +365,10 @@ const Analytics = () => {
 
                   {/* Content */}
                   <div className="text-center">
-                    <h3 className="text-xl font-bold text-slate-900 mb-3 group-hover:text-blue-700 transition-colors">
+                    <h3 className="text-xl font-bold text-[var(--text-primary)] mb-3 group-hover:text-[var(--color-secondary-700)] transition-colors">
                       {step.title}
                     </h3>
-                    <p className="text-slate-600 leading-relaxed text-sm">
+                    <p className="text-[var(--text-secondary)] leading-relaxed text-sm">
                       {step.description}
                     </p>
                   </div>
@@ -374,27 +377,27 @@ const Analytics = () => {
                   <div className="mt-6 flex flex-wrap justify-center gap-2">
                     {idx === 0 && (
                       <>
-                        <span className="px-3 py-1 rounded-full bg-blue-50 text-blue-600 text-xs font-medium">Smart Intake</span>
-                        <span className="px-3 py-1 rounded-full bg-indigo-50 text-indigo-600 text-xs font-medium">Auto-Detect</span>
+                        <span className="px-3 py-1 rounded-full bg-[var(--color-secondary-50)] text-[var(--color-secondary-600)] text-xs font-medium">Smart Intake</span>
+                        <span className="px-3 py-1 rounded-full bg-[var(--color-primary-50)] text-[var(--color-primary-600)] text-xs font-medium">Auto-Detect</span>
                       </>
                     )}
                     {idx === 1 && (
                       <>
-                        <span className="px-3 py-1 rounded-full bg-purple-50 text-purple-600 text-xs font-medium">AI Research</span>
-                        <span className="px-3 py-1 rounded-full bg-pink-50 text-pink-600 text-xs font-medium">Instant Draft</span>
+                        <span className="px-3 py-1 rounded-full bg-[var(--color-primary-100)] text-[var(--color-primary-600)] text-xs font-medium">AI Research</span>
+                        <span className="px-3 py-1 rounded-full bg-[var(--color-secondary-100)] text-[var(--color-secondary-600)] text-xs font-medium">Instant Draft</span>
                       </>
                     )}
                     {idx === 2 && (
                       <>
-                        <span className="px-3 py-1 rounded-full bg-green-50 text-green-600 text-xs font-medium">Case Win Rate</span>
-                        <span className="px-3 py-1 rounded-full bg-teal-50 text-teal-600 text-xs font-medium">80% Faster</span>
+                        <span className="px-3 py-1 rounded-full bg-[var(--color-success-100)] text-[var(--color-success-600)] text-xs font-medium">Case Win Rate</span>
+                        <span className="px-3 py-1 rounded-full bg-[var(--color-secondary-100)] text-[var(--color-secondary-600)] text-xs font-medium">80% Faster</span>
                       </>
                     )}
                   </div>
 
                   {/* Hover Glow Effect */}
-                  <div className="absolute inset-0 rounded-3xl bg-gradient-to-r from-blue-500/0 via-indigo-500/0 to-purple-500/0 
-                                  group-hover:from-blue-500/5 group-hover:via-indigo-500/5 group-hover:to-purple-500/5 
+                  <div className="absolute inset-0 rounded-3xl bg-gradient-to-r from-[var(--color-secondary-500)]/0 via-[var(--color-primary-500)]/0 to-[var(--color-secondary-500)]/0 
+                                  group-hover:from-[var(--color-secondary-500)]/5 group-hover:via-[var(--color-primary-500)]/5 group-hover:to-[var(--color-secondary-500)]/5 
                                   transition-all duration-500 pointer-events-none" />
                 </div>
 
@@ -402,9 +405,9 @@ const Analytics = () => {
                 {idx < 2 && (
                   <div className="hidden lg:flex absolute top-1/2 -right-4 transform -translate-y-1/2 z-20">
                     <div className="w-8 h-8 rounded-full bg-white shadow-md flex items-center justify-center
-                                    border border-slate-100 group-hover:border-blue-200 group-hover:shadow-blue-500/20
+                                    border border-[var(--border-light)] group-hover:border-[var(--color-secondary-200)] group-hover:shadow-[var(--color-secondary-500)]/20
                                     transition-all duration-300">
-                      <svg className="w-4 h-4 text-slate-400 group-hover:text-blue-500 transition-colors"
+                      <svg className="w-4 h-4 text-[var(--color-neutral-400)] group-hover:text-[var(--color-secondary-500)] transition-colors"
                         fill="none" viewBox="0 0 24 24" stroke="currentColor">
                         <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 5l7 7-7 7" />
                       </svg>
@@ -417,12 +420,12 @@ const Analytics = () => {
 
           {/* Bottom AI Assistant CTA */}
           <div className="mt-20 text-center">
-            <div className="inline-flex items-center gap-4 px-8 py-4 rounded-2xl bg-gradient-to-r from-slate-900 to-slate-800 
-                            shadow-2xl shadow-slate-900/20 hover:shadow-slate-900/30 transition-all duration-300
+            <div className="inline-flex items-center gap-4 px-8 py-4 rounded-2xl bg-gradient-to-r from-[var(--color-neutral-900)] to-[var(--color-neutral-800)] 
+                            shadow-2xl shadow-[var(--color-neutral-900)]/20 hover:shadow-[var(--color-neutral-900)]/30 transition-all duration-300
                             group cursor-pointer">
               {/* Small Robot Avatar */}
               <div className="relative">
-                <div className="w-12 h-12 rounded-xl bg-gradient-to-br from-blue-400 to-indigo-500 flex items-center justify-center
+                <div className="w-12 h-12 rounded-xl bg-gradient-to-br from-[var(--color-secondary-400)] to-[var(--color-primary-500)] flex items-center justify-center
                                 group-hover:scale-110 transition-transform duration-300">
                   <svg className="w-7 h-7 text-white" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                     <rect x="6" y="4" width="12" height="12" rx="2" strokeWidth="2" />
@@ -433,13 +436,13 @@ const Analytics = () => {
                     <path d="M8 19h8" strokeWidth="2" strokeLinecap="round" />
                   </svg>
                 </div>
-                <span className="absolute -top-1 -right-1 w-3 h-3 bg-green-400 rounded-full border-2 border-slate-800 
+                <span className="absolute -top-1 -right-1 w-3 h-3 bg-[var(--color-success-500)] rounded-full border-2 border-[var(--color-neutral-800)] 
                                  animate-pulse" />
               </div>
 
               <div className="text-left">
                 <p className="text-white font-semibold text-lg">Need help with a legal matter?</p>
-                <p className="text-slate-400 text-sm">Our AI legal assistant is here to guide you step by step</p>
+                <p className="text-[var(--color-neutral-400)] text-sm">Our AI legal assistant is here to guide you step by step</p>
               </div>
 
               <div className="ml-4 w-10 h-10 rounded-full bg-white/10 flex items-center justify-center

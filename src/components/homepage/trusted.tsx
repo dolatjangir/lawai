@@ -13,7 +13,7 @@ const cards: Card[] = [
   {
     title: "Indian Legal Research Agent",
     desc: "Searches thousands of Indian statutes, case laws, and legal commentaries instantly — delivering precise, cited research in seconds.",
-    img: "https://res.cloudinary.com/djipgt6vc/image/upload/v1775477233/lead-generation-active-robo_mu4ybt.png",
+    img: "/indian-legal-research-agent.png",
   },
   {
     title: "Contract & Agreement Agent",
