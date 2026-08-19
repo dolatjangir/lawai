@@ -1,325 +1,461 @@
-"use client";
+import React from 'react';
+import { 
+  Search, 
+  BookOpen, 
+  Scale, 
+  Sparkles, 
+  Filter, 
+  Quote, 
+  FolderOpen, 
+  Database, 
+  Link2, 
+  Bell, 
+  Share2, 
+  Gavel, 
+  BookText, 
+  Building2, 
+  FileText, 
+  ShieldCheck, 
+  Headphones,
+  ArrowRight,
+  Calendar,
+  ChevronLeft,
+  ChevronRight,
 
-import Image from "next/image";
-import Link from "next/link";
+  Mail,
+  Phone,
+  MapPin
+} from 'lucide-react';
+import { FaFacebookF, FaInstagram, FaLinkedin, FaTwitter, FaYoutube } from 'react-icons/fa';
 
-export default function LawSetuLanding() {
+export default function LawSetuLandingPage() {
   return (
-    <div className="min-h-screen bg-white font-sans text-slate-800">
-     
+    <div className="min-h-screen bg-[var(--bg-primary)] font-sans text-[var(--text-primary)]">
 
-      {/* ========== HERO ========== */}
-  <section className="relative overflow-hidden bg-white">
-  {/* Colored top background (covers ~58% of height) */}
-  <div className="absolute inset-x-0 top-0 h-[64%] bg-gradient-to-br from-[var(--color-primary-700)] via-[var(--color-primary-600)] to-[var(--color-secondary-800)]" />
 
-  <div className="relative z-10 mx-auto grid max-w-7xl items-center gap-10 px-6 py-16 lg:grid-cols-2 lg:py-20">
-    {/* Left content */}
-    <div className="text-white pt-16 sm:pt-32">
-      <h1 className="text-4xl font-bold leading-tight tracking-tight sm:text-5xl">
-        MEET OUR INDIAN LEGAL
-        <br />
-        RESEARCH AGENT
-      </h1>
-      <p className="mt-4 text-lg font-medium text-white/90">
-        Your Gateway to Comprehension and Precise
-        <br />
-        Indian Law Insights
-      </p>
-      <p className="mt-14 max-w-md text-md leading-relaxed font-bold text-black/80 ">
-        Lorem ipsum profesionet sit next, senscetatur, India, lover traveled
-        tructure and overall levery and delated modisited research insights.
-      </p>
-      <Link
-        href="#learn-more"
-        className="mt-8 inline-flex items-center rounded-full bg-[var(--color-secondary-600)] px-6 py-3 text-sm font-semibold text-white shadow-md transition hover:bg-[var(--color-secondary-700)]"
-      >
-        LEARN MORE
-      </Link>
-    </div>
-
-    {/* Right image – positioned so lower part sits on white */}
-    <div className="relative flex justify-center lg:justify-end">
-      <div className="relative w-full max-w-lg translate-y-6 lg:translate-y-10">
-        <Image
-          src="/hero-right-img.png"   // ← use the exact image you just uploaded
-          alt="Indian Legal Research Agent illustration"
-          width={620}
-          height={500}
-          className="h-auto w-full object-contain drop-shadow-xl"
-          priority
-        />
-      </div>
-    </div>
-  </div>
-</section>
-
-      {/* ========== KEY CAPABILITIES ========== */}
-      <section className="mx-auto max-w-7xl px-6 py-16">
-        <h2 className="mb-10 text-2xl font-bold tracking-tight text-slate-900">KEY CAPABILITIES</h2>
-
-        <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
-          {/* Card 1 */}
-          <div className="rounded-2xl border border-slate-100 bg-white p-6 shadow-sm transition hover:shadow-md">
-            <div className="mb-4 flex h-12 w-12 items-center justify-center rounded-xl bg-[var(--color-primary-50)]">
-              <svg className="h-7 w-7 text-[var(--color-primary-600)]" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={1.5}>
-                <path strokeLinecap="round" strokeLinejoin="round" d="M12 3v18m0-18c-2.5 2-4 5-4 9s1.5 7 4 9m0-18c2.5 2 4 5 4 9s-1.5 7-4 9" />
-                <path strokeLinecap="round" strokeLinejoin="round" d="M8 12h8" />
-              </svg>
-            </div>
-            <h3 className="text-sm font-bold uppercase tracking-wide text-slate-900">
-              SUPREME COURT & HIGH
-              <br />
-              COURT CASE LAW
-            </h3>
-            <p className="mt-2 text-sm leading-relaxed text-slate-500">
-              Analyse policial profections and judgments across India.
-            </p>
-          </div>
-
-          {/* Card 2 */}
-          <div className="rounded-2xl border border-slate-100 bg-white p-6 shadow-sm transition hover:shadow-md">
-            <div className="mb-4 flex h-12 w-12 items-center justify-center rounded-xl bg-[var(--color-primary-50)]">
-              <svg className="h-7 w-7 text-[var(--color-primary-600)]" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={1.5}>
-                <path strokeLinecap="round" strokeLinejoin="round" d="M12 6.75a.75.75 0 110-1.5.75.75 0 010 1.5zM12 12.75a.75.75 0 110-1.5.75.75 0 010 1.5zM12 18.75a.75.75 0 110-1.5.75.75 0 010 1.5z" />
-                <path strokeLinecap="round" strokeLinejoin="round" d="M4.5 6.75h15M4.5 12h15m-15 5.25h15" />
-              </svg>
-            </div>
-            <h3 className="text-sm font-bold uppercase tracking-wide text-slate-900">
-              CENTRAL & STATE
-              <br />
-              LEGISLATION
-            </h3>
-            <p className="mt-2 text-sm leading-relaxed text-slate-500">
-              Track laws, rotes, amendments, and notifications.
-            </p>
-          </div>
-
-          {/* Card 3 */}
-          <div className="rounded-2xl border border-slate-100 bg-white p-6 shadow-sm transition hover:shadow-md">
-            <div className="mb-4 flex h-12 w-12 items-center justify-center rounded-xl bg-[var(--color-primary-50)]">
-              <svg className="h-7 w-7 text-[var(--color-primary-600)]" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={1.5}>
-                <path strokeLinecap="round" strokeLinejoin="round" d="M19.5 14.25v-2.625a3.375 3.375 0 00-3.375-3.375h-1.5A1.125 1.125 0 0113.5 7.125v-1.5a3.375 3.375 0 00-3.375-3.375H8.25m0 12.75h7.5m-7.5 3H12M10.5 2.25H5.625c-.621 0-1.125.504-1.125 1.125v17.25c0 .621.504 1.125 1.125 1.125h12.75c.621 0 1.125-.504 1.125-1.125V11.25a9 9 0 00-9-9z" />
-              </svg>
-            </div>
-            <h3 className="text-sm font-bold uppercase tracking-wide text-slate-900">
-              LEGAL SUMMARIES &
-              <br />
-              MEMORANDA
-            </h3>
-            <p className="mt-2 text-sm leading-relaxed text-slate-500">
-              Generate coneles merenories and detailed research papers.
-            </p>
-          </div>
-        </div>
-      </section>
-
-      {/* ========== BENEFITS + AGENT CARDS ========== */}
-      <section className="mx-auto max-w-7xl px-6 pb-20">
-        <h2 className="mb-6 text-2xl font-bold tracking-tight text-slate-900">BENEFITS</h2>
-
-        {/* Tabs */}
-        <div className="mb-10 flex flex-wrap gap-8 border-b border-slate-200 text-sm font-semibold">
-          <button className="relative pb-3 text-slate-900">
-            EFFICIENT RESEARCH
-            <span className="absolute bottom-0 left-0 h-0.5 w-full bg-[var(--color-primary-600)]" />
-          </button>
-          <button className="pb-3 text-slate-400 hover:text-slate-600">ACCURACY & RELIABILITY</button>
-          <button className="pb-3 text-slate-400 hover:text-slate-600">UPDATED RESOURCE</button>
-        </div>
-
-        {/* Agent cards grid */}
-        <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
-          {/* Highlighted card */}
-          <div className="relative overflow-hidden rounded-2xl bg-gradient-to-br from-[var(--color-primary-600)] to-[var(--color-primary-800)] p-5 text-white shadow-lg">
-            <span className="absolute left-3 top-3 flex h-7 w-7 items-center justify-center rounded-full bg-white/20 text-xs font-bold">
-              0-6
-            </span>
-            <div className="mt-6">
-              <h3 className="text-sm font-bold leading-snug">
-                1. INDIAN LEGAL
-                <br />
-                RESEARCH AGENT
-              </h3>
-              <p className="mt-2 text-xs leading-relaxed text-white/80">
-                Vishaliacxoclure-temte and deccamies entigente.
+      {/* --- Hero Section --- */}
+      <section className="relative overflow-hidden bg-[var(--bg-secondary)] pb-10 pt-24">
+        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+          <div className="grid gap-12 lg:grid-cols-2 lg:gap-8 items-center">
+            {/* Left Content */}
+            <div className="flex flex-col gap-3">
+              <div className="flex items-center gap-2 bg-[var(--color-primary-100)] border border-[var(--color-primary-200)] w-fit p-2 rounded-2xl text-[var(--color-primary-600)]">
+                <Sparkles size={16} />
+                <span className="text-xs font-bold uppercase tracking-widest">AI Powered Legal Research</span>
+              </div>
+              
+              <h1 className="text-4xl font-extrabold leading-tight tracking-tight text-[var(--text-primary)] sm:text-4xl lg:text-5xl">
+                Indian Legal <br />
+                Research <span className="text-[var(--color-primary-600)]">Agent</span>
+              </h1>
+              
+              <p className="max-w-lg text-lg text-[var(--text-secondary)]">
+                Your intelligent legal research partner for Indian laws, judgments, acts, rules and more. Get accurate, relevant and up-to-date legal insights within seconds.
               </p>
-              <div className="mt-4 flex items-center justify-between">
-                <button className="rounded-full bg-white/20 px-3 py-1 text-[10px] font-semibold uppercase tracking-wider backdrop-blur">
-                  VIEW MORE
+
+              <ul className="flex flex-col gap-3">
+                {[
+                  'Search Indian Laws, Acts, Rules & Regulations',
+                  'Find Case Laws & Judgments Instantly',
+                  'Analyze with AI for Better Insights',
+                  'Save Time. Do Smarter Legal Research.'
+                ].map((item, i) => (
+                  <li key={i} className="flex items-center gap-3 text-sm font-medium text-[var(--text-secondary)]">
+                    <div className="flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-[var(--color-primary-100)] text-[var(--color-primary-600)]">
+                      <svg width="10" height="8" viewBox="0 0 10 8" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M1 4L3.5 6.5L9 1" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round"/>
+                      </svg>
+                    </div>
+                    {item}
+                  </li>
+                ))}
+              </ul>
+
+              <div className="flex flex-wrap gap-4 pt-2">
+                <button className="flex items-center gap-2 rounded-lg bg-[var(--color-primary-600)] px-6 py-3 text-sm font-bold text-white shadow-lg shadow-[var(--color-primary-600)]/30 transition-transform hover:scale-105">
+                  Start Legal Research <ArrowRight size={16} />
                 </button>
-                <svg className="h-5 w-5 text-white/70" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={1.5}>
-                  <path strokeLinecap="round" strokeLinejoin="round" d="M21 21l-5.197-5.197m0 0A7.5 7.5 0 105.196 5.196a7.5 7.5 0 0010.607 10.607z" />
-                </svg>
+                <button className="flex items-center gap-2 rounded-lg border border-[var(--border-medium)] bg-white px-6 py-3 text-sm font-bold text-[var(--text-secondary)] transition-colors hover:bg-[var(--bg-secondary)]">
+                  Book a Demo <Calendar size={16} />
+                </button>
+              </div>
+            </div>
+
+            {/* Right Content (Cards + Image) */}
+            <div className="relative">
+              {/* Floating Cards */}
+              <div className="absolute -left-4 top-10 z-10  hidden w-48 rounded-xl bg-white  shadow-xl shadow-black/5 lg:block">
+               
+               <div className="flex items-center gap-3 p-2">
+                 <div className="mb-2 flex min-h-12 min-w-12 items-center justify-center rounded-lg bg-[var(--color-primary-50)] text-[var(--color-primary-600)]">
+                  <BookOpen size={24} />
+                </div>
+                <div>
+                <h3 className="text-sm font-bold text-[var(--text-primary)]">Laws & Acts</h3>
+                <p className="text-xs text-[var(--text-tertiary)]">Access Bare Acts, Rules, Regulations & Notifications.</p>
+                </div>
+                </div>
+              </div>
+
+              <div className="absolute -right-4 top-0 z-10 hidden w-48 rounded-xl bg-white  shadow-xl shadow-black/5 lg:block">
+                <div className="flex items-center gap-3 p-2">
+                <div className="mb-2 flex min-h-12 min-w-12 items-center justify-center rounded-lg bg-[var(--color-secondary-50)] text-[var(--color-secondary-600)]">
+                  <Filter size={24} />
+                </div>
+                <div>
+                <h3 className="text-sm font-bold text-[var(--text-primary)]">Advanced Filters</h3>
+                <p className="text-xs text-[var(--text-tertiary)]">Filter by court, date, citation, bench, keywords & more.</p>
+              </div>
+              </div>
+              </div>
+
+              <div className="absolute -left-12 bottom-42 z-10 hidden w-48 rounded-xl bg-white  shadow-xl shadow-black/5 lg:block">
+               <div className="flex items-center gap-3 p-2">
+                <div className="mb-2 flex min-h-12 min-w-12 items-center justify-center rounded-lg bg-[var(--color-primary-50)] text-[var(--color-primary-600)]">
+                  <Scale size={24} />
+                </div>
+                <div>
+                <h3 className="text-sm font-bold text-[var(--text-primary)]">Case Law Search</h3>
+                <p className="text-xs text-[var(--text-tertiary)]">Search judgments from Supreme Court, High Courts & Tribunals.</p>
+             </div>
+             </div>
+              </div>
+
+              <div className="absolute -right-12 bottom-50 z-10 hidden w-48 rounded-xl bg-white  shadow-xl shadow-black/5 lg:block">
+                <div className="flex items-center gap-3 p-2">
+                <div className="mb-2 flex min-h-12 min-w-12 items-center justify-center rounded-lg bg-[var(--color-secondary-50)] text-[var(--color-secondary-600)]">
+                  <Quote size={24} />
+                </div>
+                <div>
+                <h3 className="text-sm font-bold text-[var(--text-primary)]">Citations & Precedents</h3>
+                <p className="text-xs text-[var(--text-tertiary)]">Find relevant precedents and cited judgments instantly.</p>
+              </div>
+              </div>
+              </div>
+
+              <div className="absolute -bottom-2 -left-16 z-10 hidden w-48 rounded-xl bg-white  shadow-xl shadow-black/5 lg:block">
+                <div className="flex items-center gap-3 p-2">
+                <div className="mb-2 flex min-h-12 min-w-12 items-center justify-center rounded-lg bg-[var(--color-primary-50)] text-[var(--color-primary-600)]">
+                  <Sparkles size={24} />
+                </div>
+                <div>
+                <h3 className="text-sm font-bold text-[var(--text-primary)]">AI Summaries</h3>
+                <p className="text-xs text-[var(--text-tertiary)]">Get AI-powered summaries of complex judgments & legal texts.</p>
+             </div>
+             </div>
+              </div>
+
+              <div className="absolute -bottom-4 -right-18 z-10 hidden w-48 rounded-xl bg-white  shadow-xl shadow-black/5 lg:block">
+                 <div className="flex items-center gap-3 p-2">
+                <div className="mb-2 flex min-h-12 min-w-12 items-center justify-center rounded-lg bg-[var(--color-secondary-50)] text-[var(--color-secondary-600)]">
+                  <FolderOpen size={24} />
+                </div>
+                <div>
+                <h3 className="text-sm font-bold text-[var(--text-primary)]">Save & Organize</h3>
+                <p className="text-xs text-[var(--text-tertiary)]">Save research, create folders & access anytime.</p>
+              </div>
+              </div>
+              </div>
+
+              {/* Hero Image */}
+              <div className="relative mx-auto w-full max-w-md lg:max-w-full">
+                <img 
+                  src="/hero-robo-with-book-and-search-image.png" 
+                  alt="AI Legal Research Robot" 
+                  className="relative z-0 mx-auto h-auto w-full object-contain drop-shadow-2xl"
+                />
               </div>
             </div>
           </div>
 
-          {/* Card 3 */}
-          <div className="rounded-2xl border border-slate-100 bg-white p-5 shadow-sm">
-            <h3 className="text-sm font-bold text-slate-900">
-              3. CORPORATE LAW
-              <br />
-              AGENT
-            </h3>
-            <p className="mt-2 text-xs leading-relaxed text-slate-500">
-              non-judicial proccedents and judgments endlaw Inis.
-            </p>
-            <div className="mt-4 flex items-center justify-between">
-              <button className="rounded-full bg-[var(--color-primary-50)] px-3 py-1 text-[10px] font-semibold uppercase tracking-wider text-[var(--color-primary-600)]">
-                VIEW MORE
+          {/* Search Bar */}
+          <div className="relative mx-auto mt-4 max-w-3xl">
+            <div className="flex items-center overflow-hidden rounded-full border border-[var(--border-medium)] bg-white shadow-lg shadow-black/5">
+              <Search className="ml-5 h-5 w-5 text-[var(--text-tertiary)]" />
+              <input 
+                type="text" 
+                placeholder="Search any law, act, case, judgment, rule or keyword..." 
+                className="flex-1 bg-transparent px-4 py-4 text-sm text-[var(--text-primary)] outline-none placeholder:text-[var(--text-tertiary)]"
+              />
+              <button className="mr-2 flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-[var(--color-primary-600)] text-white transition-transform hover:scale-105">
+                <Search size={18} />
               </button>
-              <svg className="h-5 w-5 text-[var(--color-primary-400)]" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={1.5}>
-                <path strokeLinecap="round" strokeLinejoin="round" d="M3.75 21h16.5M4.5 3h15M5.25 3v18m13.5-18v18M9 6.75h6M9 11.25h6M9 15.75h6" />
-              </svg>
+            </div>
+            
+            {/* Quick Tags */}
+            <div className="mt-4 flex flex-wrap justify-center gap-3">
+              {['IPC Section 302', 'Right to Privacy Judgment', 'RERA Act 2016', 'Cheque Bounce Cases', 'Property Law'].map((tag) => (
+                <span key={tag} className="cursor-pointer rounded-full border border-[var(--border-medium)] bg-white px-4 py-1.5 text-xs font-medium text-[var(--text-secondary)] transition-colors hover:border-[var(--color-primary-600)] hover:text-[var(--color-primary-600)]">
+                  {tag}
+                </span>
+              ))}
             </div>
           </div>
-
-          {/* Card 5 */}
-          <div className="rounded-2xl border border-slate-100 bg-white p-5 shadow-sm">
-            <h3 className="text-sm font-bold text-slate-900">
-              5. TAXATION AGENT
-            </h3>
-            <p className="mt-2 text-xs leading-relaxed text-slate-500">
-              Lorem ipsum proclomens and judgsants eaita ineis.
-            </p>
-            <div className="mt-4 flex items-center justify-between">
-              <button className="rounded-full bg-[var(--color-primary-50)] px-3 py-1 text-[10px] font-semibold uppercase tracking-wider text-[var(--color-primary-600)]">
-                VIEW MORE
-              </button>
-              <svg className="h-5 w-5 text-[var(--color-primary-400)]" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={1.5}>
-                <path strokeLinecap="round" strokeLinejoin="round" d="M2.25 18.75a60.07 60.07 0 0115.797 2.101c.727.198 1.453-.342 1.453-1.096V18.75M3.75 4.5v.75A.75.75 0 013 6h-.75m0 0v-.375c0-.621.504-1.125 1.125-1.125H20.25M2.25 6v9m18-10.5v.75c0 .414.336.75.75.75h.75m-1.5-1.5h.375c.621 0 1.125.504 1.125 1.125v9.75c0 .621-.504 1.125-1.125 1.125h-.375m1.5-1.5H21a.75.75 0 00-.75.75v.75m0 0H3.75m0 0h-.375a1.125 1.125 0 01-1.125-1.125V15m1.5 1.5v-.75A.75.75 0 003 15h-.75M15 10.5a3 3 0 11-6 0 3 3 0 016 0zm3 0h.008v.008H18V10.5zm-12 0h.008v.008H6V10.5z" />
-              </svg>
-            </div>
-          </div>
-
-          {/* Card 7 */}
-          <div className="rounded-2xl border border-slate-100 bg-white p-5 shadow-sm">
-            <h3 className="text-sm font-bold text-slate-900">
-              7. TAXATION AGENT
-            </h3>
-            <p className="mt-2 text-xs leading-relaxed text-slate-500">
-              horem.ipsum.goussmirenits and didnkante reslicy wans.
-            </p>
-            <div className="mt-4 flex items-center justify-between">
-              <button className="rounded-full bg-[var(--color-primary-50)] px-3 py-1 text-[10px] font-semibold uppercase tracking-wider text-[var(--color-primary-600)]">
-                VIEW MORE
-              </button>
-              <svg className="h-5 w-5 text-[var(--color-primary-400)]" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={1.5}>
-                <path strokeLinecap="round" strokeLinejoin="round" d="M19.5 14.25v-2.625a3.375 3.375 0 00-3.375-3.375h-1.5A1.125 1.125 0 0113.5 7.125v-1.5a3.375 3.375 0 00-3.375-3.375H8.25m2.25 0H5.625c-.621 0-1.125.504-1.125 1.125v17.25c0 .621.504 1.125 1.125 1.125h12.75c.621 0 1.125-.504 1.125-1.125V11.25a9 9 0 00-9-9z" />
-              </svg>
-            </div>
-          </div>
-
-          {/* Card 5 (second row) */}
-          <div className="rounded-2xl border border-slate-100 bg-white p-5 shadow-sm">
-            <h3 className="text-sm font-bold text-slate-900">
-              5. CORPORATE
-              <br />
-              AGENT
-            </h3>
-            <p className="mt-2 text-xs leading-relaxed text-slate-500">
-              Ankcyz-adiholt pwontsars and judgments anai-India.
-            </p>
-            <div className="mt-4 flex items-center justify-between">
-              <button className="rounded-full bg-[var(--color-primary-50)] px-3 py-1 text-[10px] font-semibold uppercase tracking-wider text-[var(--color-primary-600)]">
-                VIEW MORE
-              </button>
-              <svg className="h-5 w-5 text-[var(--color-primary-400)]" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={1.5}>
-                <path strokeLinecap="round" strokeLinejoin="round" d="M12 3v18m0-18c-2.5 2-4 5-4 9s1.5 7 4 9m0-18c2.5 2 4 5 4 9s-1.5 7-4 9" />
-              </svg>
-            </div>
-          </div>
-
-          {/* Card 6 */}
-          <div className="rounded-2xl border border-slate-100 bg-white p-5 shadow-sm">
-            <h3 className="text-sm font-bold text-slate-900">
-              6. TRRENITEE
-              <br />
-              RESOURCE
-            </h3>
-            <p className="mt-2 text-xs leading-relaxed text-slate-500">
-              loowen realthiiet svontaws and jurigments asreia Indie.
-            </p>
-            <div className="mt-4 flex items-center justify-between">
-              <button className="rounded-full bg-[var(--color-primary-50)] px-3 py-1 text-[10px] font-semibold uppercase tracking-wider text-[var(--color-primary-600)]">
-                VIEW MORE
-              </button>
-              <svg className="h-5 w-5 text-[var(--color-primary-400)]" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={1.5}>
-                <path strokeLinecap="round" strokeLinejoin="round" d="M19.5 14.25v-2.625a3.375 3.375 0 00-3.375-3.375h-1.5A1.125 1.125 0 0113.5 7.125v-1.5a3.375 3.375 0 00-3.375-3.375H8.25m0 12.75h7.5m-7.5 3H12M10.5 2.25H5.625c-.621 0-1.125.504-1.125 1.125v17.25c0 .621.504 1.125 1.125 1.125h12.75c.621 0 1.125-.504 1.125-1.125V11.25a9 9 0 00-9-9z" />
-              </svg>
-            </div>
-          </div>
-
-          {/* Card 7 (second) */}
-          <div className="rounded-2xl border border-slate-100 bg-white p-5 shadow-sm">
-            <h3 className="text-sm font-bold text-slate-900">
-              7. TAXATION
-              <br />
-              AGENT
-            </h3>
-            <p className="mt-2 text-xs leading-relaxed text-slate-500">
-              lorem oolirent pwontaams and ddotfiet/ar aukans Indis.
-            </p>
-            <div className="mt-4 flex items-center justify-between">
-              <button className="rounded-full bg-[var(--color-primary-50)] px-3 py-1 text-[10px] font-semibold uppercase tracking-wider text-[var(--color-primary-600)]">
-                VIEW MORE
-              </button>
-              <svg className="h-5 w-5 text-[var(--color-primary-400)]" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={1.5}>
-                <path strokeLinecap="round" strokeLinejoin="round" d="M19.5 14.25v-2.625a3.375 3.375 0 00-3.375-3.375h-1.5A1.125 1.125 0 0113.5 7.125v-1.5a3.375 3.375 0 00-3.375-3.375H8.25m2.25 0H5.625c-.621 0-1.125.504-1.125 1.125v17.25c0 .621.504 1.125 1.125 1.125h12.75c.621 0 1.125-.504 1.125-1.125V11.25a9 9 0 00-9-9z" />
-              </svg>
-            </div>
-          </div>
-
-          {/* Card 9 */}
-          <div className="rounded-2xl border border-slate-100 bg-white p-5 shadow-sm">
-            <h3 className="text-sm font-bold text-slate-900">
-              9. LAW LEGAL
-              <br />
-              RESEARCH AGENT
-            </h3>
-            <p className="mt-2 text-xs leading-relaxed text-slate-500">
-              lorem aenwi amasaaooss and dupaite/ taraaite nagers.
-            </p>
-            <div className="mt-4 flex items-center justify-between">
-              <button className="rounded-full bg-[var(--color-primary-50)] px-3 py-1 text-[10px] font-semibold uppercase tracking-wider text-[var(--color-primary-600)]">
-                VIEW MORE
-              </button>
-              <svg className="h-5 w-5 text-[var(--color-primary-400)]" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={1.5}>
-                <path strokeLinecap="round" strokeLinejoin="round" d="M9 17.25v1.007a3 3 0 01-.879 2.122L7.5 21h9l-.621-.621A3 3 0 0115 18.257V17.25m6-12V15a2.25 2.25 0 01-2.25 2.25H5.25A2.25 2.25 0 013 15V5.25A2.25 2.25 0 015.25 3h13.5A2.25 2.25 0 0121 5.25z" />
-              </svg>
-            </div>
-          </div>
-        </div>
-
-        {/* Visit Website button */}
-        <div className="mt-12 flex justify-center">
-          <Link
-            href="/"
-            className="rounded-full bg-[var(--color-primary-600)] px-8 py-3 text-sm font-semibold text-white shadow-md transition hover:bg-[var(--color-primary-700)]"
-          >
-            VISIT WEBSITE
-          </Link>
         </div>
       </section>
 
-      {/* ========== FOOTER ========== */}
-      <footer className="border-t border-slate-100 bg-white py-6">
-        <div className="mx-auto flex max-w-7xl flex-col items-center justify-between gap-4 px-6 text-sm text-slate-500 sm:flex-row">
-          <div className="flex gap-6">
-            <Link href="/about" className="hover:text-[var(--color-primary-600)]">
-              About
-            </Link>
-            <Link href="/contact" className="hover:text-[var(--color-primary-600)]">
-              Contact
-            </Link>
-            <Link href="/privacy" className="hover:text-[var(--color-primary-600)]">
-              Privacy
-            </Link>
+      {/* --- Features Section --- */}
+      <section className="py-10">
+        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+          <div className="mb-4 text-center flex flex-col items-center">
+            <div className="mb-2 border border-[var(--color-primary-600)] w-fit rounded-2xl p-2 bg-[var(--color-primary-100)]  flex items-center justify-center gap-2 text-[var(--color-primary-600)]">
+              <Sparkles size={14} />
+              <span className="text-xs font-bold uppercase tracking-widest">Powerful Capabilities</span>
+            </div>
+            <h2 className="text-3xl font-bold text-[var(--text-primary)] sm:text-4xl">
+              Everything You Need for <span className="text-[var(--color-primary-600)]">Powerful Legal Research</span> 
+            </h2>
           </div>
-          <p>© Copyright LawSetu 2024. All rights reserved.</p>
+
+          <div className="grid gap-8 sm:grid-cols-2 lg:grid-cols-3">
+            {[
+              { icon: Database, title: 'Comprehensive Database', desc: 'Access Indian Laws, Acts, Rules, Notifications, Circulars, and more in one place.', color: 'text-[var(--color-primary-600)] bg-[var(--color-primary-50)]' },
+              { icon: Scale, title: 'Case Law Research', desc: 'Search across Supreme Court, High Courts, NCLT, NCLAT & other tribunals.', color: 'text-[var(--color-secondary-600)] bg-[var(--color-secondary-50)]' },
+              { icon: Sparkles, title: 'Advanced AI Insights', desc: 'AI summarizes judgments and highlights key legal principles and points.', color: 'text-[var(--color-primary-600)] bg-[var(--color-primary-50)]' },
+              { icon: Link2, title: 'Citation Tracker', desc: 'Find citing and cited judgments, track legal precedents easily.', color: 'text-[var(--color-secondary-600)] bg-[var(--color-secondary-50)]' },
+              { icon: Bell, title: 'Keep Updated', desc: 'Stay updated with latest judgments, amendments and legal updates.', color: 'text-[var(--color-primary-600)] bg-[var(--color-primary-50)]' },
+              { icon: Share2, title: 'Export & Share', desc: 'Export research in PDF, DOCX or share with your team securely.', color: 'text-[var(--color-secondary-600)] bg-[var(--color-secondary-50)]' },
+            ].map((feature, idx) => (
+              <div key={idx} className="group rounded-2xl bg-[var(--color-primary-100)]/20 border border-[var(--color-primary-300)]  p-8 transition-all hover:-translate-y-1 hover:shadow-xl hover:shadow-black/5">
+                <div className={`mb-4 flex h-12 w-12 items-center justify-center rounded-xl ${feature.color}`}>
+                  <feature.icon size={24} />
+                </div>
+                <h3 className="mb-2 text-lg font-bold text-[var(--text-primary)]">{feature.title}</h3>
+                <p className="text-sm leading-relaxed text-[var(--text-secondary)]">{feature.desc}</p>
+              </div>
+            ))}
+          </div>
         </div>
-      </footer>
+      </section>
+
+      {/* --- Stats Section --- */}
+      <section className="bg-linear-to-l from-[var(--color-secondary-700)] max-w-7xl mx-auto rounded-xl to-[var(--color-primary-600)] py-6 text-white">
+        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+          <div className="grid grid-cols-2 gap-8 md:grid-cols-3 lg:grid-cols-6">
+            {[
+              { icon: Gavel, val: '2M+', label: 'Judgments' },
+              { icon: BookText, val: '500+', label: 'Bare Acts' },
+              { icon: Building2, val: '150+', label: 'Tribunals & Courts' },
+              { icon: FileText, val: '10K+', label: 'Legal Updates' },
+              { icon: ShieldCheck, val: '98.7%', label: 'Accuracy' },
+              { icon: Headphones, val: '24/7', label: 'AI Research Assistant' },
+            ].map((stat, idx) => (
+              <div key={idx} className="flex flex-row items-center text-center">
+                <stat.icon className="mb-2 h-10 w-10 opacity-40" />
+                <div className="ml-2 flex flex-col items-start">
+                <div className="text-2xl font-bold sm:text-3xl">{stat.val}</div>
+                <div className="text-xs font-medium opacity-80">{stat.label}</div>
+              </div></div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* --- How It Works --- */}
+      <section className="bg-[var(--bg-secondary)] py-10 my-4">
+        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+          <div className="mb-8 flex flex-col items-center text-center">
+            <div className="mb-2 flex items-center border border-[var(--color-primary-600]) bg-[var(--color-primary-100)] py-2 px-3 rounded-xl w-fit justify-center gap-2 text-[var(--color-primary-600)]">
+              <Sparkles size={14} />
+              <span className="text-xs font-bold uppercase tracking-widest">How It Works</span>
+            </div>
+            <h2 className="text-3xl font-bold text-[var(--text-primary)] sm:text-4xl">
+              Simple Steps to Get <span className="text-[var(--color-primary-600)]">Legal Answers</span>
+            </h2>
+          </div>
+
+          <div className="relative grid gap-12 md:grid-cols-4">
+            {/* Connecting Line (Desktop) */}
+            <div className="absolute left-0 right-0 top-8 hidden h-0.5 bg-[var(--border-medium)] md:block">
+              <div className="mx-auto h-full w-3/4 bg-[var(--color-primary-200)]"></div>
+            </div>
+
+            {[
+              { step: '1', icon: Search, title: 'Enter Your Query', desc: 'Type your legal question, keyword, act or case name.' },
+              { step: '2', icon: Sparkles, title: 'AI Researches', desc: 'Our AI searches across laws, judgments & legal documents.' },
+              { step: '3', icon: FileText, title: 'Analyze & Summarize', desc: 'Get AI summary, key points, citations & legal insights.' },
+              { step: '4', icon: ShieldCheck, title: 'Use with Confidence', desc: 'Save, export or share your research easily.' },
+            ].map((item, idx) => (
+              <div key={idx} className="relative z-10 flex flex-col items-center text-center">
+                <div className="mb-4 flex h-16 w-16 items-center justify-center rounded-full border-4 border-[var(--bg-secondary)] bg-[var(--color-primary-600)] text-white shadow-lg">
+                  <item.icon size={24} />
+                </div>
+                <div className="mb-2 flex h-6 w-6 items-center justify-center rounded-full bg-[var(--color-primary-100)] text-xs font-bold text-[var(--color-primary-700)]">
+                  {item.step}
+                </div>
+                <h3 className="mb-2 text-lg font-bold text-[var(--text-primary)]">{item.title}</h3>
+                <p className="text-sm text-[var(--text-secondary)]">{item.desc}</p>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* --- Practice Areas --- */}
+      <section className="py-10">
+        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+          <div className="mb-12 flex flex-col items-center text-center">
+            <div className="mb-2 flex items-center justify-center gap-2 border border-[var(--color-primary-600]) bg-[var(--color-primary-100)] py-2 px-3 rounded-xl text-[var(--color-primary-600)]">
+              <Sparkles size={14} />
+              <span className="text-xs font-bold uppercase tracking-widest">Covers All Major Practice Areas</span>
+            </div>
+          </div>
+
+          <div className="grid grid-cols-2 gap-4 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-8">
+            {[
+              { icon: Scale, label: 'Civil Law' },
+              { icon: Gavel, label: 'Criminal Law' },
+              { icon: Building2, label: 'Corporate Law' },
+              { icon: FileText, label: 'Tax Law' },
+              { icon: UsersIcon, label: 'Labour Law' },
+              { icon: UsersIcon, label: 'Family Law' },
+              { icon: Building2, label: 'Property Law' },
+              { icon: GridIcon, label: '& More' },
+            ].map((area, idx) => (
+              <div key={idx} className="flex flex-col items-center gap-3 rounded-xl border border-[var(--border-light)] bg-white p-6 transition-all hover:border-[var(--color-primary-300)] hover:shadow-md">
+                <area.icon className="h-8 w-8 text-[var(--color-primary-600)]" />
+                <span className="text-xs font-bold text-[var(--text-primary)]">{area.label}</span>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* --- Testimonials --- */}
+      <section className="bg-[var(--bg-secondary)] py-20">
+        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+          <div className="mb-12 text-center">
+            <div className="mb-2 flex items-center justify-center gap-2 text-[var(--color-primary-600)]">
+              <Sparkles size={14} />
+              <span className="text-xs font-bold uppercase tracking-widest">Trusted by Legal Professionals</span>
+            </div>
+            <h2 className="text-3xl font-bold text-[var(--text-primary)] sm:text-4xl">
+              What Legal Professionals Say
+            </h2>
+          </div>
+
+          <div className="relative">
+            <div className="grid gap-8 md:grid-cols-3">
+              {[
+                { 
+                  text: "LawSetu Legal Research Agent saves me hours of research every day. The AI summaries and judgment insights are extremely accurate.", 
+                  name: "Adv. Rohan Mehta", 
+                  role: "High Court, Delhi",
+                  color: "text-[var(--color-primary-600)]"
+                },
+                { 
+                  text: "The most comprehensive and reliable legal research platform for Indian law. Highly recommended for every lawyer.", 
+                  name: "Adv. Neha Sharma", 
+                  role: "Supreme Court, New Delhi",
+                  color: "text-[var(--color-secondary-600)]"
+                },
+                { 
+                  text: "Excellent tool for case law research and keeping up with legal updates. Very user-friendly and insightful.", 
+                  name: "Adv. Amit Verma", 
+                  role: "Corporate Lawyer, Mumbai",
+                  color: "text-[var(--color-primary-600)]"
+                },
+              ].map((t, idx) => (
+                <div key={idx} className="relative rounded-2xl bg-white p-8 shadow-sm">
+                  <Quote className={`absolute right-8 top-8 h-8 w-8 opacity-10 ${t.color}`} />
+                  <p className="mb-6 text-sm leading-relaxed text-[var(--text-secondary)]">{t.text}</p>
+                  <div className="flex items-center gap-3">
+                    <div className="h-10 w-10 overflow-hidden rounded-full bg-[var(--bg-tertiary)]">
+                       <img src={`https://api.dicebear.com/7.x/avataaars/svg?seed=${t.name}`} alt={t.name} className="h-full w-full" />
+                    </div>
+                    <div>
+                      <div className="text-sm font-bold text-[var(--text-primary)]">{t.name}</div>
+                      <div className="text-xs text-[var(--text-tertiary)]">{t.role}</div>
+                    </div>
+                  </div>
+                  <div className="mt-4 flex gap-1">
+                    {[1,2,3,4,5].map(s => <div key={s} className="h-2 w-2 rounded-full bg-yellow-400" />)}
+                  </div>
+                </div>
+              ))}
+            </div>
+            
+            {/* Arrows */}
+            <button className="absolute -left-4 top-1/2 hidden h-10 w-10 -translate-y-1/2 items-center justify-center rounded-full border border-[var(--border-medium)] bg-white text-[var(--text-secondary)] shadow-sm lg:flex">
+              <ChevronLeft size={20} />
+            </button>
+            <button className="absolute -right-4 top-1/2 hidden h-10 w-10 -translate-y-1/2 items-center justify-center rounded-full border border-[var(--border-medium)] bg-white text-[var(--text-secondary)] shadow-sm lg:flex">
+              <ChevronRight size={20} />
+            </button>
+          </div>
+        </div>
+      </section>
+
+      {/* --- CTA Section --- */}
+      <section className="mx-4 mb-10 sm:mx-6 lg:mx-8">
+        <div className="mx-auto max-w-7xl rounded-3xl bg-linear-to-l from-[var(--color-secondary-700)] to-[var(--color-primary-500)] p-4 sm:p-6 lg:p-8">
+          <div className="flex flex-col items-center justify-between gap-8 lg:flex-row">
+            <div className="flex items-start gap-6">
+              <div className="flex h-16 w-16 shrink-0 items-center justify-center rounded-2xl bg-white/10 text-white">
+                <Sparkles size={32} />
+              </div>
+              <div>
+                <h2 className="text-2xl font-bold text-white sm:text-3xl">Smarter Research. Better Arguments. Stronger Cases.</h2>
+                <p className="mt-2 text-[var(--color-primary-100)]">Unlock the power of AI for accurate, fast and reliable legal research.</p>
+              </div>
+            </div>
+            <div className="flex shrink-0 gap-4">
+              <button className="rounded-lg bg-white px-6 py-3 text-sm font-bold text-[var(--color-primary-700)] transition-transform hover:scale-105">
+                Start Legal Research
+              </button>
+              <button className="rounded-lg border border-white/30 px-6 py-3 text-sm font-bold text-white transition-colors hover:bg-white/10">
+                Book a Demo
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+
     </div>
   );
+}
+
+// Helper Icons not in main lucide import set
+function UsersIcon(props: React.SVGProps<SVGSVGElement>) {
+  return (
+    <svg
+      {...props}
+      xmlns="http://www.w3.org/2000/svg"
+      width="24"
+      height="24"
+      viewBox="0 0 24 24"
+      fill="none"
+      stroke="currentColor"
+      strokeWidth="2"
+      strokeLinecap="round"
+      strokeLinejoin="round"
+    >
+      <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2" />
+      <circle cx="9" cy="7" r="4" />
+      <path d="M22 21v-2a4 4 0 0 0-3-3.87" />
+      <path d="M16 3.13a4 4 0 0 1 0 7.75" />
+    </svg>
+  )
+}
+
+function GridIcon(props: React.SVGProps<SVGSVGElement>) {
+  return (
+    <svg
+      {...props}
+      xmlns="http://www.w3.org/2000/svg"
+      width="24"
+      height="24"
+      viewBox="0 0 24 24"
+      fill="none"
+      stroke="currentColor"
+      strokeWidth="2"
+      strokeLinecap="round"
+      strokeLinejoin="round"
+    >
+      <rect width="7" height="7" x="3" y="3" rx="1" />
+      <rect width="7" height="7" x="14" y="3" rx="1" />
+      <rect width="7" height="7" x="14" y="14" rx="1" />
+      <rect width="7" height="7" x="3" y="14" rx="1" />
+    </svg>
+  )
 }

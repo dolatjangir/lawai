@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
 import Header from "@/components/homepage/header";
+import LayoutWrapper from "@/components/layoutwrapper/layoutwrapper";
 
 
 export const metadata: Metadata = {
@@ -16,8 +17,9 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       className={` h-full antialiased`}
     >
       <body className="min-h-full flex flex-col">
-         <Header/>
+        <LayoutWrapper>
         {children}
+        </LayoutWrapper>
         
         </body>
     </html>
