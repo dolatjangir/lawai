@@ -50,6 +50,7 @@ import AgentShowcase from '@/components/homepage/benefits';
 import TestimonialsSection from '@/components/homepage/testimonial';
 import FaqSection from '@/components/homepage/faq';
 import FinalCTA from '@/components/homepage/finalcta';
+import WhyChooseLawSetu from '@/components/homepage/whyChooseUs';
 
 
 
@@ -419,15 +420,7 @@ const Home = () => {
 
       {/* Trusted By Section */}
       <Trusted/>
-    <div className="relative w-full h-3/4">
- 
-      {/* analytics */}
-       <div className=" z-10">
-    <Analytics/>
-    </div>
-    </div>
-    
-      {/* Features Section */}
+           {/* Features Section */}
       {/* <Features/> */}
       {/* hand image section */}
 <section className="py-4 bg-white">
@@ -464,8 +457,14 @@ const Home = () => {
     </div>
   </div>
 </section>
+
+ <WhyChooseLawSetu/>
+
+    
  {/* this is chart section */}
- <section className="py-4 bg-white">
+
+ 
+ <section className="py-8 bg-white">
   <div className="max-w-6xl mx-auto px-6">
     <div className="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
       
@@ -512,6 +511,14 @@ Most potential clients hire the firm that replies first. Our AI responds instant
     </div>
   </div>
 </section>
+    <div className="relative w-full h-3/4">
+ 
+      {/* analytics */}
+       <div className=" z-10">
+    <Analytics/>
+    </div>
+    </div>
+ 
     {/* AI Benefits Section - EstateAi */}
 <AgentShowcase/>
       {/* Testimonials */}

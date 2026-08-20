@@ -34,6 +34,7 @@ import {
   Factory,
 } from "lucide-react";
 import { FaFacebookMessenger, FaInstagram, FaLinkedin, FaTwitter } from "react-icons/fa";
+import Link from "next/link";
 
 export default function LawSetuLandingPage() {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
@@ -357,9 +358,9 @@ export default function LawSetuLandingPage() {
       </section>
 
       {/* Trusted By */}
-      <section className="border-y border-[var(--border-light)] bg-[var(--bg-secondary)] py-10">
-        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-          <p className="mb-8 text-center text-sm font-medium text-[var(--text-tertiary)]">
+      <section className=" bg-[var(--bg-secondary)] py-10">
+        <div className="mx-auto max-w-8xl px-4 sm:px-6 lg:px-8">
+          <p className="mb-8 text-center text-sm font-semibold text-[var(--text-tertiary)]">
             Trusted by leading companies and legal teams
           </p>
           <div className="flex flex-wrap items-center justify-center gap-5 opacity-60 grayscale transition-all hover:grayscale-0 sm:gap-8">
@@ -383,9 +384,10 @@ export default function LawSetuLandingPage() {
       </section>
 
       {/* Features Section */}
-      <section id="features" className="py-10 sm:py-14">
+      <section id="features" className="py-10 ">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-          <div className="mb-8 text-center">
+         <div className="flex flex-col sm:flex-row justify-between">
+          <div className="mb-8 text-start">
             <div className="mb-4 inline-flex items-center border border-[var(--color-primary-600)] bg-[var(--bg-primary-100)] p-2 rounded-2xl gap-2 text-xs font-bold uppercase tracking-wider text-[var(--color-primary-600)]">
               <Star size={12} className="fill-[var(--color-primary-500)]" />{" "}
               Features
@@ -395,33 +397,36 @@ export default function LawSetuLandingPage() {
               Manage Contracts{" "}
               <span className="text-[var(--color-primary-600)]">Smarter</span>
             </h2>
-            <p className="mx-auto max-w-2xl text-[var(--text-secondary)]">
+            <p className=" max-w-2xl text-[var(--text-secondary)]">
               AI-powered tools to draft, review, analyze and manage your
               agreements with speed, accuracy and confidence.
             </p>
-            <a
-              href="#"
-              className="mt-4 inline-flex items-center gap-1 text-sm font-semibold text-[var(--color-primary-600)] hover:underline"
+           
+          </div>
+             <Link
+               href="#"
+              className="mb-4 sm:mt-4 sm:mb-0 inline-flex  items-center gap-1 text-sm font-semibold text-[var(--color-primary-600)] hover:underline"
             >
               Explore All Features <ArrowRight size={14} />
-            </a>
-          </div>
-
-          <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+            </Link></div>
+          <div className="grid gap-3 grid-cols-1 sm:grid-cols-4 lg:grid-cols-6">
             {features.map((feature) => (
               <div
                 key={feature.title}
-                className="group rounded-2xl border border-[var(--border-light)] bg-[var(--bg-primary)] p-6 shadow-sm transition-all duration-300 hover:-translate-y-1 hover:border-[var(--color-primary-200)] hover:shadow-lg hover:shadow-[var(--color-primary-600)]/5"
+                className="group rounded-lg border border-[var(--border-light)] bg-[var(--bg-primary)] p-3  shadow-sm transition-all duration-300 hover:-translate-y-1 hover:border-[var(--color-primary-200)] hover:shadow-lg hover:shadow-[var(--color-primary-600)]/5"
               >
+                <div className="flex flex-col items-center justify-center">
                 <div className="mb-4 flex h-12 w-12 items-center justify-center rounded-xl bg-[var(--color-primary-50)] text-[var(--color-primary-600)] transition-colors group-hover:bg-[var(--color-primary-600)] group-hover:text-white">
                   <feature.icon size={22} />
                 </div>
-                <h3 className="mb-2 text-lg font-bold text-[var(--text-primary)]">
+                
+                <h3 className="mb-2 text-sm font-bold  text-[var(--text-primary)]">
                   {feature.title}
                 </h3>
                 <p className="text-sm leading-relaxed text-[var(--text-secondary)]">
                   {feature.desc}
                 </p>
+                 </div>
               </div>
             ))}
           </div>
@@ -429,7 +434,7 @@ export default function LawSetuLandingPage() {
       </section>
 
       {/* Use Cases Section */}
-      <section id="usecases" className="bg-[var(--bg-secondary)] py-10 sm:py-14">
+      <section id="usecases" className="bg-[var(--bg-secondary)] py-10">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="mb-8 text-center">
             <div className="mb-4 inline-flex items-center gap-2 border border-[var(--color-primary-600)] bg-[var(--bg-primary-100)] p-2 rounded-2xl text-xs font-bold uppercase tracking-wider text-[var(--color-primary-600)]">
@@ -445,16 +450,16 @@ export default function LawSetuLandingPage() {
             </p>
           </div>
 
-          <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+          <div className="grid gap-3 sm:grid-cols-3 lg:grid-cols-6">
             {useCases.map((useCase) => (
               <div
                 key={useCase.title}
-                className="group rounded-2xl border border-[var(--border-light)] bg-[var(--bg-primary)] p-6 text-center shadow-sm transition-all duration-300 hover:-translate-y-1 hover:shadow-lg"
+                className="group rounded-2xl border border-[var(--border-light)] bg-[var(--bg-primary)] p-4 text-center shadow-sm transition-all duration-300 hover:-translate-y-1 hover:shadow-lg"
               >
-                <div className="mx-auto mb-4 flex h-14 w-14 items-center justify-center rounded-full bg-[var(--color-primary-50)] text-[var(--color-primary-600)] transition-colors group-hover:bg-[var(--color-primary-600)] group-hover:text-white">
+                <div className="mx-auto mb-4 flex h-14 w-14 items-center justify-center rounded-full bg-[var(--color-primary-50)] text-[var(--color-primary-600)] transition-colors group-hover:bg-[var(--color-primary-600)] group-hover:rotate-[360deg] group-hover:transition-all group-hover:text-white">
                   <useCase.icon size={24} />
                 </div>
-                <h3 className="mb-2 text-lg font-bold text-[var(--text-primary)]">
+                <h3 className="mb-2 text-sm font-bold  text-[var(--text-primary)]">
                   {useCase.title}
                 </h3>
                 <p className="text-sm text-[var(--text-secondary)]">
@@ -589,7 +594,7 @@ export default function LawSetuLandingPage() {
       </section>
 
       {/* Testimonials */}
-      <section className="py-10 sm:py-14">
+      <section className="py-10 ">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="mb-8 text-center">
             <div className="mb-4 inline-flex items-center gap-2 text-xs  border border-[var(--color-primary-600)] bg-[var(--bg-primary-100)] p-2 rounded-2xl font-bold uppercase tracking-wider text-[var(--color-primary-600)]">
@@ -606,7 +611,7 @@ export default function LawSetuLandingPage() {
             {testimonials.map((testimonial, idx) => (
               <div
                 key={idx}
-                className="relative rounded-2xl border border-[var(--border-light)] bg-[var(--bg-primary)] p-8 shadow-sm transition-all hover:shadow-lg"
+                className="relative rounded-2xl border border-[var(--border-light)] bg-[var(--bg-primary)] p-4 shadow-sm transition-all hover:shadow-lg"
               >
                 <div className="mb-4 text-4xl leading-none text-[var(--color-primary-200)]">
                   &ldquo;
@@ -675,87 +680,6 @@ export default function LawSetuLandingPage() {
         </div>
       </section>
 
-      {/* Footer */}
-      <footer className="bg-slate-900 py-16 text-slate-300">
-        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-          <div className="grid gap-12 sm:grid-cols-2 lg:grid-cols-5">
-            {/* Brand */}
-            <div className="lg:col-span-2">
-              <div className="mb-4 flex items-center gap-2">
-                <div className="flex h-10 w-10 items-center justify-center rounded-lg bg-[var(--color-primary-600)] text-white">
-                  <Shield size={20} />
-                </div>
-                <span className="text-xl font-bold text-white">LawSetu</span>
-              </div>
-              <p className="mb-6 max-w-sm text-sm leading-relaxed text-slate-400">
-                AI-powered contract drafting, review, and management platform for legal professionals and businesses.
-              </p>
-              <div className="flex gap-4">
-                <a href="#" className="flex h-9 w-9 items-center justify-center rounded-lg bg-slate-800 text-slate-400 transition-colors hover:bg-[var(--color-primary-600)] hover:text-white">
-                  <FaTwitter size={16} />
-                </a>
-                <a href="#" className="flex h-9 w-9 items-center justify-center rounded-lg bg-slate-800 text-slate-400 transition-colors hover:bg-[var(--color-primary-600)] hover:text-white">
-                  <FaFacebookMessenger size={16} />
-                </a>
-                <a href="#" className="flex h-9 w-9 items-center justify-center rounded-lg bg-slate-800 text-slate-400 transition-colors hover:bg-[var(--color-primary-600)] hover:text-white">
-                  <FaLinkedin size={16} />
-                </a>
-                <a href="#" className="flex h-9 w-9 items-center justify-center rounded-lg bg-slate-800 text-slate-400 transition-colors hover:bg-[var(--color-primary-600)] hover:text-white">
-                  <FaInstagram size={16} />
-                </a>
-              </div>
-            </div>
-
-            {/* Links */}
-            {Object.entries(footerLinks).map(([title, links]) => (
-              <div key={title}>
-                <h4 className="mb-4 text-sm font-bold uppercase tracking-wider text-white">
-                  {title}
-                </h4>
-                <ul className="space-y-3">
-                  {links.map((link) => (
-                    <li key={link}>
-                      <a
-                        href="#"
-                        className="text-sm text-slate-400 transition-colors hover:text-white"
-                      >
-                        {link}
-                      </a>
-                    </li>
-                  ))}
-                </ul>
-              </div>
-            ))}
-
-            {/* Contact */}
-            <div>
-              <h4 className="mb-4 text-sm font-bold uppercase tracking-wider text-white">
-                Contact Us
-              </h4>
-              <ul className="space-y-3">
-                <li className="flex items-center gap-2 text-sm text-slate-400">
-                  <Mail size={14} className="shrink-0 text-slate-500" />
-                  hello@lawsetu.com
-                </li>
-                <li className="flex items-center gap-2 text-sm text-slate-400">
-                  <Phone size={14} className="shrink-0 text-slate-500" />
-                  +91 98765 43210
-                </li>
-                <li className="flex items-start gap-2 text-sm text-slate-400">
-                  <MapPin size={14} className="mt-0.5 shrink-0 text-slate-500" />
-                  Jaipur, Rajasthan, India
-                </li>
-              </ul>
-            </div>
-          </div>
-
-          <div className="mt-12 border-t border-slate-800 pt-8 text-center">
-            <p className="text-xs text-slate-500">
-              &copy; 2025 LawSetu. All Rights Reserved.
-            </p>
-          </div>
-        </div>
-      </footer>
     </div>
   );
 }

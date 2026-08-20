@@ -13,6 +13,7 @@ import {
   Info,
   ArrowRight,
 } from 'lucide-react';
+import Link from 'next/link';
 
 export default function LoginPage() {
   const [showPassword, setShowPassword] = useState(false);
@@ -24,7 +25,10 @@ export default function LoginPage() {
       <div className="flex-1 flex flex-col lg:flex-row w-full bg-white">
         
         {/* Left Column - Branding & Info */}
-        <div className="hidden lg:flex max-w-dvh relative flex-col justify-between overflow-hidden bg-gradient-to-br from-[#0c051a] to-[var(--color-primary-920)] text-white">
+        <div className="hidden lg:flex lg:w-[45%] relative flex-col justify-between overflow-hidden  text-white">
+
+      <img src="/login-left-img1.png" alt="Login Background" className="absolute inset-0 w-full h-full object-cover" />
+      <div className='absolute inset-0 bg-linear-to-b from-[#0c051a] via-[var(--color-primary-920)] to-transparent'/>
           {/* Subtle Background Pattern Simulation */}
           <div className="absolute top-0 right-0 w-64 h-64 bg-white opacity-5 rounded-full blur-3xl translate-x-1/2 -translate-y-1/2" />
           <div className="absolute top-1/4 right-0 grid grid-cols-6 gap-2 p-8 opacity-20">
@@ -33,41 +37,36 @@ export default function LoginPage() {
             ))}
           </div>
 
-          <div className="p-12 relative z-10 flex-1 flex flex-col">
+          <div className="p-8 relative z-10 flex-1 flex flex-col">
             {/* Logo */}
-            <div className="flex items-center gap-3 mb-16">
-              <div className="w-10 h-10 rounded-lg border-2 border-white/20 bg-white/10 flex items-center justify-center">
-                <Scale className="w-6 h-6 text-white" />
-              </div>
-              <div>
-                <h1 className="text-2xl font-semibold tracking-wide">LawSetu</h1>
-                <p className="text-[10px] tracking-wider text-white/70 uppercase">AI Powered Legal Platform</p>
-              </div>
-            </div>
+            <Link href="/" className="flex items-center gap-3 mb-4 cursor-pointer">
+           
+             <img src="/white-lawai-logo.png" alt="LawSetu Logo" className="h-12" />
+            </Link>
 
             {/* Hero Copy */}
-            <h2 className="text-5xl font-serif font-bold leading-tight mb-4">
+            <h2 className="text-4xl font-serif font-bold leading-tight mb-1">
               Intelligent Legal <br /> Solutions. <br />
               <span className="text-transparent bg-clip-text bg-gradient-to-r from-[var(--color-primary-400)] to-[var(--color-primary-600)]">
                 Powered by AI.
               </span>
             </h2>
             
-            <p className="text-[var(--color-neutral-200)] text-lg mb-12 max-w-md leading-relaxed">
+            <p className="text-[var(--color-neutral-200)] text-md mb-2 max-w-md leading-relaxed">
               Get accurate legal answers, analyze cases, draft documents and much more with specialized AI legal agents.
             </p>
 
             <div className="w-16 h-[1px] bg-white/20 mb-10" />
 
             {/* Features List */}
-            <div className="space-y-8 flex-1">
+            <div className="space-y-4 flex-1">
               {/* Feature 1 */}
               <div className="flex items-start gap-4">
                 <div className="mt-1 p-2 rounded-lg border border-white/20 bg-white/5">
                   <ShieldCheck className="w-5 h-5 text-[var(--color-primary-200)]" />
                 </div>
                 <div>
-                  <h3 className="font-semibold text-white mb-1">Trusted by 10,000+ Users</h3>
+                  <h3 className="font-medium text-white mb-1">Trusted by 10,000+ Users</h3>
                   <p className="text-sm text-[var(--color-neutral-300)]">Lawyers, businesses & individuals across India</p>
                 </div>
               </div>
@@ -78,7 +77,7 @@ export default function LoginPage() {
                   <Lock className="w-5 h-5 text-[var(--color-primary-200)]" />
                 </div>
                 <div>
-                  <h3 className="font-semibold text-white mb-1">Secure & Confidential</h3>
+                  <h3 className="font-medium text-white mb-1">Secure & Confidential</h3>
                   <p className="text-sm text-[var(--color-neutral-300)]">Your data and conversations are always safe</p>
                 </div>
               </div>
@@ -89,7 +88,7 @@ export default function LoginPage() {
                   <Zap className="w-5 h-5 text-[var(--color-primary-200)]" />
                 </div>
                 <div>
-                  <h3 className="font-semibold text-white mb-1">AI-Powered Accuracy</h3>
+                  <h3 className="font-medium text-white mb-1">AI-Powered Accuracy</h3>
                   <p className="text-sm text-[var(--color-neutral-300)]">Advanced AI with Indian legal expertise</p>
                 </div>
               </div>
@@ -100,48 +99,28 @@ export default function LoginPage() {
                   <Clock className="w-5 h-5 text-[var(--color-primary-200)]" />
                 </div>
                 <div>
-                  <h3 className="font-semibold text-white mb-1">24/7 Legal Support</h3>
+                  <h3 className="font-medium text-white mb-1">24/7 Legal Support</h3>
                   <p className="text-sm text-[var(--color-neutral-300)]">Get help anytime, anywhere</p>
                 </div>
               </div>
             </div>
           </div>
 
-          {/* Bottom Illustration (Simulated with a styled block matching the aesthetic) */}
-          <div className="h-64 w-full relative z-0 mt-auto">
-             <img 
-               src="https://images.unsplash.com/photo-1589829085413-56de8ae18c73?q=80&w=1200&auto=format&fit=crop" 
-               alt="Legal Concept"
-               className="w-full h-full object-cover object-center opacity-40 mix-blend-overlay border-t-4 border-[var(--color-primary-800)]"
-             />
-             <div className="absolute inset-0 bg-gradient-to-t from-[#0c051a] via-transparent to-transparent" />
-             {/* Text overlay on image like in the screenshot */}
-             <div className="absolute bottom-8 left-1/2 -translate-x-1/2 text-center text-[var(--color-warning-500)] font-serif border-y border-[var(--color-warning-600)] py-1 px-8 bg-black/40 backdrop-blur-sm">
-                <span className="block text-xl tracking-widest uppercase">Constitution</span>
-                <span className="block text-sm tracking-widest uppercase">Of India</span>
-             </div>
-          </div>
+         
         </div>
 
         {/* Right Column - Login Form */}
-        <div className="flex-1 relative flex flex-col justify-center items-center p-6 lg:p-12 bg-[#f8fafc]">
-          {/* Top Right Actions */}
-          <div className="absolute top-8 right-12 text-sm text-[var(--color-neutral-600)] hidden md:block">
-            Don't have an account?{' '}
-            <a href="#" className="text-[var(--color-primary-600)] font-semibold hover:underline">
-              Sign Up
-            </a>
-          </div>
-
+        <div className="flex-1 relative lg:w-[55%] flex flex-col justify-center items-center p-4 lg:p-4 bg-[#f8fafc]">
+        
           {/* Login Card */}
-          <div className="w-full max-w-[480px] bg-white rounded-2xl shadow-[0_8px_30px_rgb(0,0,0,0.04)] border border-[var(--color-neutral-100)] p-10">
+          <div className="w-full max-w-[480px] bg-white rounded-2xl shadow-[0_8px_30px_rgb(0,0,0,0.04)] border border-[var(--color-neutral-100)] p-6">
             <div className="text-center mb-8">
               <h2 className="text-2xl font-bold text-[var(--color-neutral-900)] mb-2">Welcome Back!</h2>
               <p className="text-[var(--color-neutral-500)] text-sm">Login to your LawSetu account to continue</p>
             </div>
 
             {/* Tabs */}
-            <div className="flex border-b border-[var(--color-neutral-200)] mb-8">
+            <div className="flex border-b border-[var(--color-neutral-200)] mb-5">
               <button
                 onClick={() => setActiveTab('email')}
                 className={`flex-1 pb-3 text-sm font-medium flex items-center justify-center gap-2 relative ${
@@ -173,7 +152,7 @@ export default function LoginPage() {
             </div>
 
             {/* Form */}
-            <form className="space-y-5">
+            <form className="space-y-3">
               <div>
                 <label className="block text-sm font-medium text-[var(--color-neutral-900)] mb-2">
                   Email Address
@@ -235,8 +214,10 @@ export default function LoginPage() {
                   </label>
                 </div>
                 <div className="flex items-center gap-1 text-sm text-[var(--color-neutral-500)] cursor-help">
-                  Keep me signed in
-                  <Info className="w-4 h-4" />
+                  Dont have any account?
+                              <a href="#" className="text-[var(--color-primary-600)] font-semibold hover:underline">
+              Sign Up
+            </a>
                 </div>
               </div>
 
@@ -249,7 +230,7 @@ export default function LoginPage() {
               </button>
             </form>
 
-            <div className="mt-8 relative">
+            <div className="mt-4 relative">
               <div className="absolute inset-0 flex items-center">
                 <div className="w-full border-t border-[var(--color-neutral-200)]" />
               </div>
@@ -258,7 +239,7 @@ export default function LoginPage() {
               </div>
             </div>
 
-            <div className="mt-8 space-y-3">
+            <div className="mt-4 space-y-2">
               <button className="w-full flex items-center justify-center gap-3 px-4 py-2.5 border border-[var(--color-neutral-200)] rounded-lg shadow-sm bg-white text-sm font-medium text-[var(--color-neutral-700)] hover:bg-[var(--color-neutral-50)] transition-colors">
                 <svg className="w-5 h-5" viewBox="0 0 24 24">
                   <path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z" fill="#4285F4" />
@@ -279,25 +260,25 @@ export default function LoginPage() {
               </button>
             </div>
 
-            <div className="mt-8 flex items-start gap-3 bg-[var(--color-neutral-50)] p-4 rounded-lg">
+            {/* <div className="mt-4 flex items-start gap-3 bg-[var(--color-neutral-50)] p-4 rounded-lg">
               <ShieldCheck className="w-5 h-5 text-[var(--color-primary-600)] flex-shrink-0 mt-0.5" />
               <p className="text-xs text-[var(--color-neutral-600)] leading-relaxed">
                 Your data is protected with end-to-end encryption and we never share your information.
               </p>
-            </div>
+            </div> */}
           </div>
         </div>
       </div>
 
       {/* Global Footer */}
-      <footer className="w-full bg-white border-t border-[var(--color-neutral-200)] py-5 px-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-sm text-[var(--color-neutral-600)]">
+      {/* <footer className="w-full bg-white border-t border-[var(--color-neutral-200)] py-5 px-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-sm text-[var(--color-neutral-600)]">
         <p>© 2025 LawSetu. All rights reserved.</p>
         <div className="flex items-center gap-6">
           <a href="#" className="hover:text-[var(--color-primary-600)] transition-colors">Privacy Policy</a>
           <a href="#" className="hover:text-[var(--color-primary-600)] transition-colors">Terms of Service</a>
           <a href="#" className="hover:text-[var(--color-primary-600)] transition-colors">Help Center</a>
         </div>
-      </footer>
+      </footer> */}
     </div>
   );
 }

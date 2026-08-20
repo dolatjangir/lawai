@@ -2,6 +2,7 @@
 
 import { usePathname } from "next/navigation";
 import Header from "../homepage/header";
+import LawSetuFooter from "../footer";
 // import Header from "../header/header";
 // import Footer from "../footer/footer";
 // import WhatsAppButton from "@/components/whatsapp-button/whatsapp";
@@ -17,8 +18,8 @@ export default function LayoutWrapper({ children }: { children: React.ReactNode 
     <>
       {!hideLayout && <Header />}
       {children}
-       {/* {!hideLayout && <WhatsAppButton/>}
-      {!hideLayout && <Footer />} */}
+       {/* {!hideLayout && <WhatsAppButton/>} */}
+      {!hideLayout && <LawSetuFooter />}
     </>
   );
 }

@@ -1,5 +1,6 @@
 import { ChevronRight } from 'lucide-react';
 import { useEffect, useRef } from 'react'
+import WhyChooseLawSetu from './whyChooseUs';
 
 interface Card {
   title: string
@@ -218,35 +219,7 @@ const Analytics = () => {
 
   return (
     <>
-      <section id="analytics" className="py-20">
-        <div className="container mx-auto px-4">
-          <h2 className="font-['var(--font-head)] text-[var(--color-primary-600)] text-3xl md:text-5xl text-center mb-4">
-            Your Complete Legal AI Platform
-          </h2>
-          <p className="text-center text-[var(--color-text-muted)] max-w-2xl mx-auto mb-16 text-lg">
-            Research statutes, draft contracts, analyze cases, and automate legal workflows — all powered by AI trained on Indian law.
-          </p>
-
-          <div className="relative w-full flex justify-center">
-            <div className="w-full">
-              <img
-                src="https://res.cloudinary.com/djipgt6vc/image/upload/v1775625175/ai-dash-mobile_heogas.png"
-                className="w-full h-auto object-cover rounded-2xl block sm:hidden"
-                alt="LawAI Dashboard"
-              />
-              <img
-                src="https://res.cloudinary.com/djipgt6vc/image/upload/v1774526986/ai-dashboard-sec_ngpvcl.png"
-                className="w-full h-auto object-cover rounded-2xl hidden sm:block"
-                alt="LawAI Dashboard"
-              />
-            </div>
-          </div>
-
-          <div className="relative w-full mt-10">
-            <HomeAutomationsPage />
-          </div>
-        </div>
-      </section>
+   
 
       {/* How It Works */}
       <section id="how-it-works" className="py-24 relative overflow-hidden bg-gradient-to-b from-[var(--color-neutral-50)] via-white to-[var(--color-neutral-50)]">
