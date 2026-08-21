@@ -110,7 +110,7 @@ body {
 @tailwind utilities;
 
 :root {
- /* Primary Brand Colors (Green Theme) */
+ /* Primary Brand Colors (purple Theme) */
   --color-primary-50:  #f5edfb;
   --color-primary-100: #ead9f7;
   --color-primary-200: #d6b3ef;
@@ -126,7 +126,7 @@ body {
   /* Secondary Colors — keep or update to complement purple */
   --color-secondary-50: #eef6ff;
   --color-secondary-100: #d9eaff;
-  --color-secondary-200: #b3d5ff;
+  --color-secondary-200: #b3d5ff;    
   --color-secondary-300: #8dc0ff;
   --color-secondary-400: #66abff;
   --color-secondary-500: #4096ff;

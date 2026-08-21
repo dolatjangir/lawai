@@ -38,7 +38,7 @@ export default function LoginPage() {
           </div>
 
           <div className="p-8 relative z-10 flex-1 flex flex-col">
-            {/* Logo */}
+            {/* Logo */} 
             <Link href="/" className="flex items-center gap-3 mb-4 cursor-pointer">
            
              <img src="/white-lawai-logo.png" alt="LawSetu Logo" className="h-12" />

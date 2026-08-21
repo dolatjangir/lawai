@@ -96,13 +96,13 @@ const navItems: NavItem[] = [
               icon: <img src="https://res.cloudinary.com/djipgt6vc/image/upload/v1774335520/img-3_scja92.png" className="max-w-16 max-h-16" />,
               title: "Indian Criminal Law Agent",
               description: "Navigate BNS, BNSS, and criminal procedure with AI-powered case strategy.",
-              href: "/ai-agents/Indian-Criminal-Law-Agent"
+              href: "/ai-agents/indian-criminal-law-agent"
             },
             {
               icon: <img src="https://res.cloudinary.com/djipgt6vc/image/upload/v1774335521/img-4_damgxf.png" className="max-w-16 max-h-16" />,
               title: "Property & Land Law Agent",
               description: "Resolve title disputes, RERA compliance, and land acquisiton queries.",
-              href: "/ai-agents/Property-&-Land-Law-Agent"
+              href: "/ai-agents/property-&-land-law-agent"
             },
              {
               icon: <img src="https://res.cloudinary.com/djipgt6vc/image/upload/v1774335553/img-555_kabvyd.png" className="max-w-16 max-h-16" />,
@@ -120,31 +120,31 @@ const navItems: NavItem[] = [
               icon: <img src="https://res.cloudinary.com/djipgt6vc/image/upload/v1774335521/img-6_mky5rb.png" className="max-w-16 max-h-16" />,
               title: "Consumer Law Agent",
               description: "Empower clients to fight defective products and service fraud under CPA.",
-              href: "/ai-agents/Consumer-Law-Agent"
+              href: "/ai-agents/consumer-law-agent"
             },
             {
               icon: <img src="https://res.cloudinary.com/djipgt6vc/image/upload/v1774335523/img-7_xjwzbl.png" className="max-w-16 max-h-16" />,
               title: "Business & Corporate Law Agent",
               description: "Company formation, compliance, and governance for B2B legal teams.",
-              href: "/ai-agents/Business-&-Corporate-Law-Agent"
+              href: "/ai-agents/business-&-corporate-law-agent"
             },
             {
               icon: <img src="https://res.cloudinary.com/djipgt6vc/image/upload/v1774335552/img-8_twulvb.png" className="max-w-16 max-h-16" />,
               title: "Employment & Labour Law Agent",
               description: "Draft employment contracts and resolve industrial disputes efficiently.",
-              href: "/ai-agents/Employment-&-Labour-Law-Agent"
+              href: "/ai-agents/employment-&-labour-law-agent"
             },
              {
               icon: <img src="https://res.cloudinary.com/djipgt6vc/image/upload/v1774335553/img-9_i1wlut.png" className="max-w-16 max-h-16" />,
               title: "Legal Notice & Document Agent",
               description: "Generate demand notices, affidavits, and legal drafts in minutes.",
-              href: "/ai-agents/Legal-Notice-&-Document-Agent"
+              href: "/ai-agents/legal-notice-&-document-agent"
             },
             {
               icon: <img src="https://res.cloudinary.com/djipgt6vc/image/upload/v1774335553/img-10_ajsusz.png" className="max-w-16 max-h-16 rounded-xl" />,
               title: "Case Analysis & Court Strategy Agent",
               description: "Analyze facts, predict outcomes, and build winning court strategies.",
-              href: "/ai-agents/Case-Analysis-&-Court-Strategy-Agent"
+              href: "/ai-agents/case-analysis-&-court-strategy-agent"
             },
           ]
         }

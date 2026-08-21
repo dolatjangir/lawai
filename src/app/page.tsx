@@ -464,7 +464,7 @@ const Home = () => {
  {/* this is chart section */}
 
  
- <section className="py-8 bg-white">
+ <section className="py-8 bg-white">  
   <div className="max-w-6xl mx-auto px-6">
     <div className="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
       
